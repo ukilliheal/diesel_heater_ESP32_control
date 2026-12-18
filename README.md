@@ -2,8 +2,10 @@
 
 An ESP32 sits between a Chinese diesel air heater (HCALORY 8 kW) and its LCD display, on the
 heater's "blue wire". The display and its key fob keep working as before, and the ESP32 adds a
-web page with control, schedules, temperature holds, graphs and logging, and updates itself over
-Wi-Fi.
+web page that works like a home thermostat, plus schedules, graphs and logging, and updates
+itself over Wi-Fi.
+
+<p align="center"><img src="docs/web-mobile-dark.png" width="320" alt="The heater's web page on a phone in dark mode: room temperature 70 degrees on a dial, keep the room at 72 plus or minus 2 with minus and plus buttons, Running, heating to 74 until 21:30, a Turn off button, and chips for battery, fuel pump, fan and heat exchanger"></p>
 
 **Status:** in daily use on one heater (an ESP32 DevKit V1 as the man in the middle) since
 December 2026; an ESP32-S3 Super Mini build is in progress. Notes below are the original
