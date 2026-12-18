@@ -2,7 +2,9 @@
 // Don't edit: edit CHANGELOG.md. Served at /changelog for the page's "What's new".
 #pragma once
 
-const char kChangelog[] PROGMEM = R"CL(## v10 (2026-12-18)
+const char kChangelog[] PROGMEM = R"CL(## v11 (2026-12-18)
+- Logging and time server can be set on the page (More, "Logging and time"): the Splunk HTTP Event Collector's address, port and token, and the time server. Before, only a build with home_config.h could set them, so a board on a published release had no way to turn logging on. The token is never shown back; "Turn logging off" removes it.
+## v10 (2026-12-18)
 - Updates: the board missed the newest release once Gitea's list got long (v8 said "latest heater-v7" when v8 was out). It now reads the list a piece at a time, so the number of releases doesn't matter.
 - Updates: the board only checks Gitea while the heater is off, so a slow Gitea can't pause the link to a running heater.
 - New page layout, like a home thermostat: the room temperature on a dial, + and − to set the temperature to keep (72 °F ± 2 °F to start with), and one Turn on / Turn off button with how long to run (12 hours to start with, up to 3 days).

@@ -140,6 +140,15 @@ nav a.on{color:var(--acc)}nav a i{display:block;font-style:normal;font-size:20px
 <div class="f"><label for="stz">Time zone</label><select id="stz"></select></div>
 <div class="row"><button id="sset" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Save these settings</button></div>
 <div class="sub" id="setmsg" style="margin-top:8px"></div></div>
+<div class="card" id="logcard"><div class="k">Logging and time</div>
+<div id="lstat" style="font-weight:600;margin-top:6px"></div><div class="sub" id="lsub"></div>
+<div class="f"><label for="lhost">Log server (Splunk HTTP Event Collector)</label><input id="lhost" maxlength="63" autocapitalize="off" spellcheck="false" style="width:150px"></div>
+<div class="f"><label for="lport">Port</label><input id="lport" type="number" min="1" max="65535" style="width:90px"></div>
+<div class="f"><label for="ltok">Token</label><input id="ltok" type="password" maxlength="64" autocomplete="new-password" spellcheck="false" style="width:170px"></div>
+<div class="f"><label for="lntp">Time server (NTP)</label><input id="lntp" maxlength="63" autocapitalize="off" spellcheck="false" style="width:150px"></div>
+<div class="row"><button id="lsave" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Save</button><button id="loff" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Turn logging off</button></div>
+<div class="sub" id="lmsg" style="margin-top:8px"></div>
+<div class="sub" style="margin-top:6px">Events go over plain HTTP to a Splunk HTTP Event Collector, or anything that accepts the same format. Leave Token empty to keep the saved one; with no token, nothing is sent. The time server sets the board's clock, which schedules need. A build made with home_config.h puts its own values back at every restart.</div></div>
 <div class="card"><div class="k">Firmware</div>
 <div class="row" style="align-items:center;margin-top:6px"><div id="fw" style="flex:1"></div><button id="upd" class="lb">Check for update</button></div>
 <div id="updcard" style="display:none;margin-top:10px"><div id="updtxt" style="font-weight:600"></div><div class="sub" id="updnote"></div>
@@ -217,7 +226,7 @@ function render(){if(!d)return;const x=d.data||{};$('unit').textContent=F?'°F':
   $('inst').disabled=!d.ota_ready;$('updnote').textContent=d.ota_ready?'The board restarts to install it (about 30 s).':'Waiting: updates only install while the heater is off. '+d.update;}
  if(document.activeElement!==$('autoupd'))$('autoupd').checked=!!d.auto_update;
  $('rbt').disabled=!stale&&st!==0;
- renderSched();renderWifi();renderName();
+ renderSched();renderWifi();renderName();renderLog();
  $('age').textContent='Updated '+(d.heater_age_ms>=0?(d.heater_age_ms/1000).toFixed(1)+' s ago':'never');}
 const DN=['S','M','T','W','T','F','S'],TZS=[['PST8PDT,M3.2.0,M11.1.0','US Pacific'],['MST7MDT,M3.2.0,M11.1.0','US Mountain'],['MST7','Arizona'],['CST6CDT,M3.2.0,M11.1.0','US Central'],['EST5EDT,M3.2.0,M11.1.0','US Eastern'],['AKST9AKDT,M3.2.0,M11.1.0','Alaska'],['HST10','Hawaii'],['UTC0','UTC']];
 let sdays=0x7F,sfilled=false,editIdx=null,listKey='';
@@ -375,6 +384,17 @@ async function pollLog(){if(logPaused)return;try{const t=await (await fetch('/ap
 $('logp').onclick=()=>{logPaused=!logPaused;$('logp').textContent=logPaused?'Resume':'Pause';if(!logPaused)pollLog()};
 $('logc').onclick=()=>{$('log').innerHTML=''};
 $('logd').onchange=()=>{document.querySelectorAll('#log [data-k="d"]').forEach(r=>r.style.display=$('logd').checked?'':'none')};
+let logFilled=false;
+function renderLog(){const l=d.log;if(!l)return;
+ if(!logFilled){$('lhost').value=l.host;$('lport').value=l.port;$('lntp').value=l.ntp;logFilled=true}
+ $('ltok').placeholder=l.token?'saved':'none';
+ $('lstat').textContent=!l.on?'Logging off':l.last===200?'Logging to '+l.host:l.last===0?'Logging on, nothing sent yet':'Logging on, but the server isn\'t accepting events';
+ $('lsub').textContent=(l.on?l.sent+' sent'+(l.failed?', '+l.failed+' failed sends':'')+(l.last&&l.last!==200?' · last reply: '+(l.last<0?'no connection':l.last===401||l.last===403?'token refused (HTTP '+l.last+')':'HTTP '+l.last):'')+(l.queued?' · '+l.queued+' waiting':'')+' · ':'')+(l.clock?'clock set':'clock not set yet');
+ $('loff').disabled=!l.token}
+async function lpost(clear){const b='host='+encodeURIComponent($('lhost').value)+'&port='+encodeURIComponent($('lport').value)+'&ntp='+encodeURIComponent($('lntp').value)+'&token='+encodeURIComponent(clear?'':$('ltok').value)+(clear?'&clear=1':'');
+ try{const r=await (await fetch('/api/logging',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b})).json();
+  $('lmsg').textContent=r.ok?(clear?'Logging turned off.':'Saved.'):r.msg;if(r.ok){$('ltok').value='';logFilled=false;poll()}}catch(e){$('lmsg').textContent='Board not reachable'}}
+$('lsave').onclick=()=>lpost(false);$('loff').onclick=()=>{if(confirm('Turn logging off? This removes the saved token.'))lpost(true)};
 let idFilled=false;
 function renderName(){if(!d.name)return;$('hname').textContent=d.name;document.title=d.name;
  if(!idFilled){$('iname').value=d.name;$('imdns').value=d.mdns;idFilled=true}}
@@ -448,6 +468,7 @@ void handleStatus() {
   j += ",\"cmd_result\":\"" + jsonEscape(cmdResult) + "\"";
   if (kTxEnabled) j += "," + sched::statusFields();
   j += "," + net::statusFields();
+  j += "," + hec::statusFields();
   j += ",\"data\":{" + hec::exchangeFields(haveDisplay ? displayFrame : nullptr, haveHtr ? lastHtr : nullptr, 0) + "}}";
   server.send(200, "application/json", j);
 }
@@ -522,6 +543,16 @@ void begin() {
         mdnsStarted = false;
         ota::mdnsAnnounced = false;
       }
+    }
+    sendResult(err);
+  });
+  server.on("/api/logging", HTTP_POST, [] {  // log server (Splunk HEC) and time server
+    String err = hec::setServers(server.arg("host"), server.arg("port").toInt(), server.arg("token"),
+                                 server.arg("clear") == "1", server.arg("ntp"));
+    if (!err.length()) {
+      sched::applyTz();  // setting the time server resets the time zone
+      elog::add('i', "log server %s:%u (%s), time server %s", cfg::hecHost.c_str(), cfg::hecPort,
+                cfg::hecToken.length() ? "on" : "off: no token", cfg::ntpHost.c_str());
     }
     sendResult(err);
   });

@@ -23,7 +23,7 @@ constexpr int kBatchMax = 20;             // one post: up to ~17 KB
 constexpr uint32_t kOffEveryMs = 30000;  // heater off and nothing changing: one event per 30 s
 constexpr uint32_t kRunEveryMs = 1000;   // heater doing anything: one event per second
 
-bool enabled = false, hecOn = false, fullRate = false;  // enabled: Wi-Fi on; hecOn: Splunk on
+bool enabled = false, hecOn = false, fullRate = false, senderStarted = false;  // enabled: Wi-Fi on; hecOn: Splunk on
 uint32_t sent = 0, failedPosts = 0, dropped = 0, lastPostMs = 0;
 int lastCode = 0;
 char host[24] = "heater-sniffer";
@@ -171,8 +171,19 @@ void senderTask(void*) {
     }
     String body;
     for (auto& e : batch) body += e;
-    http.begin(client, cfg::hecHost, cfg::hecPort, "/services/collector/event");
-    http.addHeader("Authorization", String("Splunk ") + cfg::hecToken);
+    // The page can change the server while this runs (other core): copy it under the lock.
+    xSemaphoreTake(lock, portMAX_DELAY);
+    String hHost = cfg::hecHost, hToken = cfg::hecToken;
+    uint16_t hPort = cfg::hecPort;
+    xSemaphoreGive(lock);
+    static String lastHost;
+    if (hHost != lastHost) {
+      http.end();  // don't reuse a keep-alive connection to the old server
+      lastHost = hHost;
+    }
+    if (!hToken.length()) continue;  // logging was turned off meanwhile: drop this batch
+    http.begin(client, hHost, hPort, "/services/collector/event");
+    http.addHeader("Authorization", String("Splunk ") + hToken);
     http.addHeader("Content-Type", "application/json");
     http.setTimeout(5000);
     int code = http.POST(body);
@@ -197,6 +208,16 @@ void senderTask(void*) {
   }
 }
 
+// The SNTP client keeps a pointer to the server name, not a copy: give it storage that lasts,
+// alternating between two buffers so the one in use is never overwritten.
+void setNtp(const String& server) {
+  static char buf[2][64];
+  static int which = 0;
+  which ^= 1;
+  strlcpy(buf[which], server.c_str(), sizeof buf[which]);
+  configTime(0, 0, buf[which]);  // resets TZ to UTC: the caller sets the time zone again
+}
+
 void begin() {
   // Wi-Fi is always on: with no saved network (or it's down), wifi_ap.h starts the board's own
   // fallback network, where the page can set one.
@@ -208,16 +229,67 @@ void begin() {
   WiFi.setAutoReconnect(true);
   if (cfg::ssid.length()) WiFi.begin(cfg::ssid.c_str(), cfg::pass.c_str());
   else Serial.println("-- no Wi-Fi network saved: the fallback network will start (set one on the page)");
-  configTime(0, 0, cfg::ntpHost.c_str());
+  setNtp(cfg::ntpHost);
   lock = xSemaphoreCreateMutex();
   enabled = true;
   hecOn = cfg::hecToken.length() > 0;
   if (hecOn) {
     xTaskCreatePinnedToCore(senderTask, "hec", 8192, nullptr, 1, nullptr, 0);
+    senderStarted = true;
     Serial.printf("-- Wi-Fi/Splunk on: host=%s, HEC %s:%u, index from the token\n", host, cfg::hecHost.c_str(), cfg::hecPort);
   } else {
     Serial.printf("-- Wi-Fi on (host=%s), Splunk off: no HEC token in flash\n", host);
   }
+}
+
+// Log server, token and time server from the page. An empty token keeps the saved one unless
+// clearToken; with no token, logging is off. Returns an error, or "" if saved and applied.
+String setServers(String host, long port, String token, bool clearToken, String ntp) {
+  host.trim();
+  token.trim();
+  ntp.trim();
+  if (!cfg::hostOk(host)) return "log server: a host name or IP address";
+  if (port < 1 || port > 65535) return "port must be 1 to 65535";
+  if (!cfg::hostOk(ntp)) return "time server: a host name or IP address";
+  if (token.length() > 64) return "token is too long";
+  for (char ch : token)
+    if (!isalnum((unsigned char)ch) && ch != '-') return "token: letters, digits and - only";
+  if (!lock) return "not ready yet";
+  String tok = clearToken ? String("") : token.length() ? token : cfg::hecToken;
+  cfg::saveServers(host, (uint16_t)port, tok, ntp);
+  xSemaphoreTake(lock, portMAX_DELAY);
+  cfg::hecHost = host;
+  cfg::hecPort = (uint16_t)port;
+  cfg::hecToken = tok;
+  hecOn = tok.length() > 0;
+  if (!hecOn) {
+    queue.clear();
+    queueBytes = 0;
+  }
+  sent = failedPosts = 0;
+  lastCode = 0;
+  xSemaphoreGive(lock);
+  if (hecOn && !senderStarted) {
+    xTaskCreatePinnedToCore(senderTask, "hec", 8192, nullptr, 1, nullptr, 0);
+    senderStarted = true;
+  }
+  if (ntp != cfg::ntpHost) {
+    cfg::ntpHost = ntp;
+    setNtp(ntp);
+  }
+  return "";
+}
+
+// For the web page: never the token itself, only whether one is saved.
+String statusFields() {
+  char b[300];
+  snprintf(b, sizeof b,
+           "\"log\":{\"host\":\"%s\",\"port\":%u,\"token\":%s,\"on\":%s,\"ntp\":\"%s\",\"clock\":%s,"
+           "\"sent\":%lu,\"failed\":%lu,\"last\":%d,\"queued\":%u}",
+           cfg::hecHost.c_str(), cfg::hecPort, cfg::hecToken.length() ? "true" : "false", hecOn ? "true" : "false",
+           cfg::ntpHost.c_str(), timeOk() ? "true" : "false", (unsigned long)sent, (unsigned long)failedPosts, lastCode,
+           (unsigned)queued());
+  return String(b);
 }
 
 String statusLine() {

@@ -83,6 +83,12 @@ Events wait in RAM, up to 40 KB (about 45 readings), if Splunk is down; the olde
 beyond that. While Wi-Fi is down the readings aren't kept at all, only command, schedule and
 update events (from v9; the old limit of 600 events was more memory than the board has).
 
+**From the page (v11):** More, "Logging and time" sets the HEC server, port and token, and the
+time server, on any build (`POST /api/logging`, form fields `host`, `port`, `token`, `ntp`,
+`clear=1` to remove the token). The token is never sent back to the page. A build with
+`home_config.h` writes its own values back at every boot, so on such a board a page change lasts
+until the next restart; release builds keep it.
+
 **Setup (done 2026-12-11):** `python3 tools/splunk_setup.py --apply`, from the repo root.
 - It creates the index and the `diesel_heater` HEC token, using a Splunk REST login in
   `splunk/api.json` (`{"url": "https://splunk.local:8089", "token": "..."}`, gitignored;

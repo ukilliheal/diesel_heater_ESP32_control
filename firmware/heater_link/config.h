@@ -53,6 +53,25 @@ void load() {
                 hecToken.length() ? "set" : "missing", otaPass.length() ? "set" : "missing");
 }
 
+// A host name or IPv4 address, as typed on the page (letters, digits, dots and hyphens).
+bool hostOk(const String& h) {
+  if (h.length() < 1 || h.length() > 63) return false;
+  for (char ch : h)
+    if (!isalnum((unsigned char)ch) && ch != '.' && ch != '-') return false;
+  return true;
+}
+
+// Log server and time server from the page (hec::setServers checks them and applies them).
+void saveServers(const String& host, uint16_t port, const String& token, const String& ntp) {
+  Preferences p;
+  p.begin("cfg", false);
+  p.putString("hech", host);
+  p.putUShort("hecp", port);
+  p.putString("hect", token);
+  p.putString("ntp", ntp);
+  p.end();
+}
+
 // Name and web address from the page. Returns an error, or "" if saved.
 String setIdentity(const String& newName, const String& newMdns) {
   String n = newName, m = newMdns;
