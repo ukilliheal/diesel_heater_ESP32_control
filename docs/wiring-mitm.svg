@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" font-family="-apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1a1a1a">
+  <title>Diesel heater: ESP32 man-in-the-middle wiring</title>
+  <style>
+    .box { fill: #f6f6f7; stroke: #444; stroke-width: 1.5; }
+    .pin { font-size: 12px; font-weight: 600; }
+    .small { font-size: 11.5px; fill: #444; }
+    .title { font-size: 15px; font-weight: 700; }
+    .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .red { stroke: #d33a2c; } .black { stroke: #222; } .blue { stroke: #1f6fd1; }
+    .orange { stroke: #e08a00; } .teal { stroke: #0a8f7f; } .purple { stroke: #7a4dd8; }
+    .dot { stroke: none; }
+    .halo { paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+  </style>
+  <rect x="0" y="0" width="1000" height="760" fill="#ffffff"/>
+
+  <text x="40" y="34" class="title" font-size="18">Diesel heater: ESP32 between the display and the heater (man in the middle)</text>
+
+  <!-- Display and heater -->
+  <rect x="40" y="60" width="200" height="120" rx="8" class="box"/>
+  <text x="56" y="82" class="title">LCD display</text>
+  <text x="56" y="172" class="small">the heater's controller</text>
+  <text x="232" y="94" class="small" text-anchor="end">red</text>
+  <text x="232" y="124" class="small" text-anchor="end">black</text>
+  <text x="232" y="154" class="small" text-anchor="end">blue</text>
+
+  <rect x="760" y="60" width="200" height="120" rx="8" class="box"/>
+  <text x="948" y="82" class="title" text-anchor="end">Heater (ECU)</text>
+  <text x="948" y="172" class="small" text-anchor="end">via its loom / extension</text>
+  <text x="768" y="94" class="small">red</text>
+  <text x="768" y="124" class="small">black</text>
+  <text x="768" y="154" class="small">blue</text>
+
+  <!-- 5 V side: red and black stay joined; blue is cut -->
+  <path d="M240 90 H760" class="wire red"/>
+  <path d="M240 120 H760" class="wire black"/>
+  <text x="600" y="84" class="small">+5 V, stays joined</text>
+  <text x="600" y="114" class="small">ground, stays joined</text>
+
+  <path d="M340 150 H660" fill="none" stroke="#1f6fd1" stroke-width="2" stroke-dasharray="6 6" opacity="0.4"/>
+
+  <path d="M240 150 H340 V260" class="wire blue"/>
+  <path d="M760 150 H660 V260" class="wire blue"/>
+  <text x="334" y="225" class="small" text-anchor="end">blue, display half</text>
+  <text x="666" y="225" class="small">blue, heater half</text>
+
+  <!-- taps to the converter's 5 V side: red hops over black -->
+  <circle cx="440" cy="90" r="4.5" class="dot" fill="#d33a2c"/>
+  <path d="M440 90 V113 A7 7 0 0 1 440 127 V260" class="wire red"/>
+  <circle cx="560" cy="120" r="4.5" class="dot" fill="#222"/>
+  <path d="M560 120 V260" class="wire black"/>
+  <text x="446" y="215" class="small">+5 V</text>
+  <text x="566" y="215" class="small">GND</text>
+
+  <text x="390" y="144" class="small" text-anchor="middle" fill="#1f6fd1" font-weight="600">✂ cut</text>
+
+  <!-- Level converter -->
+  <rect x="300" y="260" width="400" height="120" rx="8" class="box"/>
+  <text x="340" y="281" class="pin" text-anchor="middle">HV2</text>
+  <text x="440" y="281" class="pin" text-anchor="middle">HV</text>
+  <text x="560" y="281" class="pin" text-anchor="middle">GND</text>
+  <text x="660" y="281" class="pin" text-anchor="middle">HV1</text>
+  <text x="500" y="316" class="title" text-anchor="middle">BSS138 level converter (4 channel)</text>
+  <text x="500" y="334" class="small" text-anchor="middle">5 V side above, 3.3 V side below. Channels 3 and 4 unused.</text>
+  <text x="340" y="370" class="pin" text-anchor="middle">LV2</text>
+  <text x="440" y="370" class="pin" text-anchor="middle">LV</text>
+  <text x="560" y="370" class="pin" text-anchor="middle">GND</text>
+  <text x="660" y="370" class="pin" text-anchor="middle">LV1</text>
+
+  <!-- 3.3 V side -->
+  <path d="M340 380 V500" class="wire teal"/>
+  <path d="M440 380 V500" class="wire orange"/>
+  <path d="M560 380 V500" class="wire black"/>
+  <path d="M660 380 V500" class="wire purple"/>
+  <text x="346" y="440" class="small">display data</text>
+  <text x="446" y="440" class="small">3.3 V</text>
+  <text x="566" y="440" class="small">GND</text>
+  <text x="666" y="440" class="small">heater data</text>
+
+  <!-- ESP32 -->
+  <rect x="300" y="500" width="400" height="115" rx="8" class="box"/>
+  <text x="340" y="521" class="pin" text-anchor="middle">GPIO4</text>
+  <text x="340" y="536" class="small" text-anchor="middle">(S3: GPIO5)</text>
+  <text x="440" y="521" class="pin" text-anchor="middle">3V3</text>
+  <text x="560" y="521" class="pin" text-anchor="middle">GND</text>
+  <text x="660" y="521" class="pin" text-anchor="middle">GPIO16</text>
+  <text x="660" y="536" class="small" text-anchor="middle">(S3: GPIO4)</text>
+  <text x="500" y="572" class="title" text-anchor="middle">ESP32 DevKit V1</text>
+  <text x="500" y="590" class="small" text-anchor="middle">or ESP32-S3 Super Mini (pins in brackets)</text>
+
+  <!-- Power -->
+  <path d="M500 615 V650" class="wire" stroke="#666" stroke-width="2"/>
+  <rect x="370" y="650" width="260" height="44" rx="8" fill="#eef5ec" stroke="#3a7d32" stroke-width="1.5"/>
+  <text x="500" y="668" class="pin" text-anchor="middle">USB power</text>
+  <text x="500" y="684" class="small" text-anchor="middle">phone charger or 12 V USB adapter</text>
+  <text x="500" y="716" class="small" text-anchor="middle" fill="#b3261e" font-weight="600">Never the Mac while it's wired to the heater (ground loop).</text>
+  <text x="500" y="732" class="small" text-anchor="middle" fill="#b3261e">Never the heater's red 5 V either: too weak for Wi-Fi.</text>
+
+  <!-- Pin table -->
+  <text x="40" y="275" class="title">Which ESP32 pin</text>
+  <text x="40" y="300" class="pin">Converter</text>
+  <text x="140" y="300" class="pin">DevKit V1</text>
+  <text x="215" y="300" class="pin">Super Mini</text>
+  <line x1="40" y1="307" x2="280" y2="307" stroke="#999"/>
+  <text x="40" y="326">LV1 heater</text><text x="140" y="326">GPIO16</text><text x="215" y="326">GPIO4</text>
+  <text x="40" y="346">LV2 display</text><text x="140" y="346">GPIO4</text><text x="215" y="346">GPIO5</text>
+  <text x="40" y="366">LV</text><text x="140" y="366">3V3</text><text x="215" y="366">3V3</text>
+  <text x="40" y="386">GND</text><text x="140" y="386">GND</text><text x="215" y="386">GND</text>
+
+  <!-- Wire key -->
+  <text x="40" y="430" class="title">Wires</text>
+  <line x1="40" y1="452" x2="70" y2="452" class="wire red"/><text x="80" y="456">+5 V (heater's red)</text>
+  <line x1="40" y1="476" x2="70" y2="476" class="wire black"/><text x="80" y="480">ground</text>
+  <line x1="40" y1="500" x2="70" y2="500" class="wire blue"/><text x="80" y="504">blue-wire data, 5 V</text>
+  <line x1="40" y1="524" x2="70" y2="524" class="wire purple"/><text x="80" y="528">heater data, 3.3 V</text>
+  <line x1="40" y1="548" x2="70" y2="548" class="wire teal"/><text x="80" y="552">display data, 3.3 V</text>
+  <line x1="40" y1="572" x2="70" y2="572" class="wire orange"/><text x="80" y="576">3.3 V from the ESP32</text>
+
+  <!-- Notes -->
+  <text x="745" y="275" class="title">Notes</text>
+  <g class="small">
+    <text x="745" y="298">• Only the blue wire is cut (✂). Red and</text>
+    <text x="755" y="313">black stay joined display to heater.</text>
+    <text x="745" y="336">• Cut it reversibly: lift it off the</text>
+    <text x="755" y="351">display's pad onto a 2-pin header</text>
+    <text x="755" y="366">and jumper.</text>
+    <text x="745" y="389">• No extra pull-up resistors: the</text>
+    <text x="755" y="404">converter's own 10 k is enough</text>
+    <text x="755" y="419">(more pull-up made reads worse).</text>
+    <text x="745" y="442">• The ESP32 isn't 5 V tolerant: the</text>
+    <text x="755" y="457">blue wire only through the converter.</text>
+    <text x="745" y="480">• Pin order differs between converter</text>
+    <text x="755" y="495">boards: go by the printed labels.</text>
+    <text x="745" y="518">• Listen-only and tap builds wire</text>
+    <text x="755" y="533">differently: see firmware/README.md.</text>
+  </g>
+</svg>

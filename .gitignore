@@ -1,0 +1,17 @@
+# Secrets
+home_config.h
+splunk/api.json
+*.secret
+.env
+
+# Build output
+build/
+build-*/
+.cache/
+
+# Python
+.venv/
+__pycache__/
+
+# macOS
+.DS_Store

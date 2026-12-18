@@ -1,0 +1,328 @@
+<form version="1.1" theme="dark" refresh="0">
+  <label>Diesel Heater Live</label>
+  <description>The heater's own reports, read off the blue wire by the ESP32 sniffer (index diesel_heater). Updates every few seconds. Fuel and heat figures are estimates (0.022 mL per pump stroke, ~10 kWh per litre of diesel).</description>
+
+  <init>
+    <set token="deg">°F</set>
+    <set token="vol">gal</set>
+  </init>
+
+  <fieldset submitButton="false" autoRun="true">
+    <input type="time" token="time">
+      <label>Time range (charts)</label>
+      <default>
+        <earliest>-30m</earliest>
+        <latest>now</latest>
+      </default>
+    </input>
+    <input type="dropdown" token="unit">
+      <label>Units</label>
+      <choice value="us">US (°F, gallons)</choice>
+      <choice value="metric">Metric (°C, litres)</choice>
+      <default>us</default>
+      <change>
+        <condition value="us">
+          <set token="deg">°F</set>
+          <set token="vol">gal</set>
+        </condition>
+        <condition value="metric">
+          <set token="deg">°C</set>
+          <set token="vol">L</set>
+        </condition>
+      </change>
+    </input>
+  </fieldset>
+
+  <!-- Latest exchange, for the single values. -->
+  <search id="now">
+    <query><![CDATA[
+index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+| head 1
+| eval age=round(now()-_time,0)
+| eval hx=if("$unit$"=="us", round(hx_c*9/5+32), hx_c)
+| eval fuel_rate=round(pump_hz*0.022*3.6*if("$unit$"=="us",0.264172,1),2)
+| eval heat_kw=round(pump_hz*0.022*3.6*10*0.85,1)
+| eval error=if(err_code>=2, "E-".if(err_code<11,"0","").tostring(err_code-1)." ".err_name, "None")
+| eval level=tostring(set).if(mode=="thermostat"," (thermostat)"," (fixed)")
+| table _time age state_name error hx supply_v fan_rpm glow_a glow_v pump_hz fuel_rate heat_kw level
+    ]]></query>
+    <earliest>-15m</earliest>
+    <latest>now</latest>
+    <refresh>5s</refresh>
+    <refreshType>delay</refreshType>
+  </search>
+
+  <!-- Everything over time, for the charts. -->
+  <search id="ts">
+    <query><![CDATA[
+index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+| eval hx=if("$unit$"=="us", hx_c*9/5+32, hx_c)
+| timechart bins=400 avg(hx) as heat_exchanger avg(pump_hz) as pump_hz avg(fan_rpm) as fan_rpm
+    avg(glow_a) as glow_plug_a avg(glow_v) as glow_plug_v avg(supply_v) as battery_v
+    max(state) as run_state avg(set) as level
+    ]]></query>
+    <earliest>$time.earliest$</earliest>
+    <latest>$time.latest$</latest>
+    <refresh>15s</refresh>
+    <refreshType>delay</refreshType>
+  </search>
+
+  <row>
+    <panel>
+      <title>Heater</title>
+      <single>
+        <search base="now"><query>fields state_name</query></search>
+        <option name="underLabel">run state</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Fault</title>
+      <single>
+        <search base="now"><query>fields error</query></search>
+        <option name="underLabel">heater error code</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Heat exchanger</title>
+      <single>
+        <search base="now"><query>fields hx</query></search>
+        <option name="unit">$deg$</option>
+        <option name="underLabel">body temperature</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Battery</title>
+      <single>
+        <search base="now"><query>fields supply_v</query></search>
+        <option name="unit">V</option>
+        <option name="underLabel">at the heater (reads ~0.6 V low)</option>
+        <option name="useColors">1</option>
+        <option name="colorMode">none</option>
+        <option name="rangeValues">[11.5,12.2]</option>
+        <option name="rangeColors">["0xdc4e41","0xf8be34","0x53a051"]</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Last report</title>
+      <single>
+        <search base="now"><query>fields age</query></search>
+        <option name="unit">s ago</option>
+        <option name="underLabel">from the sniffer</option>
+        <option name="useColors">1</option>
+        <option name="colorMode">none</option>
+        <option name="rangeValues">[40,120]</option>
+        <option name="rangeColors">["0x53a051","0xf8be34","0xdc4e41"]</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Power level</title>
+      <single>
+        <search base="now"><query>fields level</query></search>
+        <option name="underLabel">controller setting (8-35)</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Fuel pump</title>
+      <single>
+        <search base="now"><query>fields pump_hz</query></search>
+        <option name="unit">Hz</option>
+        <option name="numberPrecision">0.0</option>
+        <option name="underLabel">strokes per second</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Fuel use</title>
+      <single>
+        <search base="now"><query>fields fuel_rate</query></search>
+        <option name="unit">$vol$/h</option>
+        <option name="numberPrecision">0.00</option>
+        <option name="underLabel">estimate</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Heat output</title>
+      <single>
+        <search base="now"><query>fields heat_kw</query></search>
+        <option name="unit">kW</option>
+        <option name="numberPrecision">0.0</option>
+        <option name="underLabel">estimate</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Fan</title>
+      <single>
+        <search base="now"><query>fields fan_rpm</query></search>
+        <option name="unit">rpm</option>
+        <option name="underLabel">combustion air fan</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Glow plug</title>
+      <single>
+        <search base="now"><query>fields glow_a</query></search>
+        <option name="unit">A</option>
+        <option name="numberPrecision">0.0</option>
+        <option name="underLabel">current</option>
+        <option name="height">110</option>
+      </single>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Heat exchanger temperature ($deg$)</title>
+      <chart>
+        <search base="ts"><query>fields _time heat_exchanger</query></search>
+        <option name="charting.chart">line</option>
+        <option name="charting.legend.placement">none</option>
+        <option name="charting.chart.nullValueMode">connect</option>
+        <option name="charting.axisTitleX.visibility">collapsed</option>
+        <option name="charting.axisTitleY.visibility">collapsed</option>
+        <option name="height">260</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Fuel pump (Hz) and fan (rpm, right axis)</title>
+      <chart>
+        <search base="ts"><query>fields _time pump_hz fan_rpm</query></search>
+        <option name="charting.chart">line</option>
+        <option name="charting.chart.overlayFields">fan_rpm</option>
+        <option name="charting.axisY2.enabled">1</option>
+        <option name="charting.legend.placement">bottom</option>
+        <option name="charting.chart.nullValueMode">connect</option>
+        <option name="charting.axisTitleX.visibility">collapsed</option>
+        <option name="charting.axisTitleY.visibility">collapsed</option>
+        <option name="charting.axisTitleY2.visibility">collapsed</option>
+        <option name="height">260</option>
+      </chart>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Run state and power level</title>
+      <chart>
+        <search base="ts"><query>fields _time run_state level</query></search>
+        <option name="charting.chart">line</option>
+        <option name="charting.chart.overlayFields">level</option>
+        <option name="charting.axisY2.enabled">1</option>
+        <option name="charting.legend.placement">bottom</option>
+        <option name="charting.chart.nullValueMode">connect</option>
+        <option name="charting.axisTitleX.visibility">collapsed</option>
+        <option name="charting.axisTitleY.visibility">collapsed</option>
+        <option name="charting.axisTitleY2.visibility">collapsed</option>
+        <option name="charting.axisY.minimumNumber">0</option>
+        <option name="charting.axisY.maximumNumber">8</option>
+        <option name="height">220</option>
+      </chart>
+      <html>
+        <p style="font-size:12px;color:#999">Run state: 0 off, 1 start, 2 glow preheat, 3 ignition retry, 4 heating up, 5 running, 6 stop ack, 7 stopping, 8 cooldown.</p>
+      </html>
+    </panel>
+    <panel>
+      <title>Glow plug (A, V) and battery (V)</title>
+      <chart>
+        <search base="ts"><query>fields _time glow_plug_a glow_plug_v battery_v</query></search>
+        <option name="charting.chart">line</option>
+        <option name="charting.legend.placement">bottom</option>
+        <option name="charting.chart.nullValueMode">connect</option>
+        <option name="charting.axisTitleX.visibility">collapsed</option>
+        <option name="charting.axisTitleY.visibility">collapsed</option>
+        <option name="height">260</option>
+      </chart>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Run summary (time range)</title>
+      <table>
+        <search>
+          <query><![CDATA[
+index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+| sort 0 _time
+| delta _time as dt
+| eval dt=if(isnull(dt) OR dt>5, 1, dt)
+| eval ml=pump_hz*dt*0.022, burning_s=if(state>=4 AND state<=5, dt, 0)
+| stats sum(ml) as ml sum(burning_s) as burning_s count(eval(cmd=="start")) as starts
+    count(eval(cmd=="stop")) as stops max(hx_c) as max_hx min(supply_v) as min_v
+    dc(eval(if(err_code>=2, err_code, null()))) as fault_types
+| eval "Fuel used (est.)"=if("$unit$"=="us", round(ml/3785.41,3)." gal", round(ml/1000,3)." L")
+| eval "Burning time"=tostring(round(burning_s),"duration")
+| eval "Hottest exchanger"=if("$unit$"=="us", round(max_hx*9/5+32)." °F", max_hx." °C")
+| eval "Lowest battery"=min_v." V", Starts=starts, Stops=stops, "Fault codes seen"=fault_types
+| table "Burning time" "Fuel used (est.)" Starts Stops "Hottest exchanger" "Lowest battery" "Fault codes seen"
+          ]]></query>
+          <earliest>$time.earliest$</earliest>
+          <latest>$time.latest$</latest>
+          <refresh>30s</refresh>
+          <refreshType>delay</refreshType>
+        </search>
+        <option name="drilldown">none</option>
+      </table>
+    </panel>
+    <panel>
+      <title>State changes</title>
+      <table>
+        <search>
+          <query><![CDATA[
+index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+| sort 0 _time
+| streamstats current=f last(state_name) as prev
+| where isnull(prev) OR state_name!=prev OR cmd=="start" OR cmd=="stop"
+| sort 0 - _time
+| streamstats current=f last(_time) as next_t
+| eval Time=strftime(_time,"%H:%M:%S"), Lasted=tostring(round(coalesce(next_t, now())-_time),"duration")
+| eval Exchanger=if("$unit$"=="us", round(hx_c*9/5+32)." °F", hx_c." °C")
+| eval Event=if(cmd=="start","START pressed",if(cmd=="stop","STOP pressed",state_name))
+| eval Fault=if(err_code>=2, "E-".if(err_code<11,"0","").tostring(err_code-1)." ".err_name, "")
+| table Time Event Lasted Exchanger supply_v pump_hz Fault
+| rename supply_v as "Battery V", pump_hz as "Pump Hz"
+| head 25
+          ]]></query>
+          <earliest>$time.earliest$</earliest>
+          <latest>$time.latest$</latest>
+          <refresh>15s</refresh>
+          <refreshType>delay</refreshType>
+        </search>
+        <option name="drilldown">none</option>
+        <option name="count">10</option>
+      </table>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Sniffer health (last report)</title>
+      <table>
+        <search>
+          <query><![CDATA[
+index=diesel_heater sourcetype="diesel_heater:stats" kind=stats
+| head 1
+| eval Uptime=tostring(round(uptime_ms/1000),"duration"), "Wi-Fi signal"=rssi." dBm"
+| eval "Exchange period"=ctl_period_ms." ms", "Bad frames"=crc_fails, "Sent to Splunk"=hec_sent, "Lost (queue full)"=hec_dropped
+| table _time host Uptime "Wi-Fi signal" "Exchange period" "Bad frames" "Sent to Splunk" "Lost (queue full)"
+          ]]></query>
+          <earliest>-15m</earliest>
+          <latest>now</latest>
+          <refresh>60s</refresh>
+          <refreshType>delay</refreshType>
+        </search>
+        <option name="drilldown">none</option>
+      </table>
+    </panel>
+  </row>
+</form>

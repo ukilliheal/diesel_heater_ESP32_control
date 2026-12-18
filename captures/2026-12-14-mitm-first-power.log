@@ -1,0 +1,2229 @@
+# capture start 2026-12-14T13:31:00 port=/dev/cu.usbserial-0001
+13:31:01.303 ets Jul 29 2019 12:21:46
+13:31:01.303 
+13:31:01.303 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+13:31:01.303 configsip: 0, SPIWP:0xee
+13:31:01.303 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+13:31:01.303 mode:DIO, clock div:1
+13:31:01.303 load:0x3fff0040,len:4868
+13:31:01.303 load:0x40078000,len:16516
+13:31:01.303 load:0x40080400,len:3580
+13:31:01.303 entry 0x400805b4
+13:31:01.805 �
+13:31:01.805 heater_link: mode mitm, 25000 baud 8N1, heater side GPIO16, display side GPIO4 (man in the middle)
+13:31:01.805 Keys: h=hex d=decode s=stats p=pulse test r=raw edges w=wifi t=test event f=full rate S=start X=stop + -=level (mitm)
+13:31:01.805 -- mitm: no saved display frame, using the 2026-12-11 capture
+13:31:01.805 -- Wi-Fi/Splunk on: host=heater-a1b2c3, HEC splunk.local:8088, index from the token
+13:31:02.310      0.863 s  (our command)
+13:31:02.310   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:02.310   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:02.310   HTR (no reply)
+13:31:02.814      1.176 s  (our command)
+13:31:02.814   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:02.814   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:02.814   HTR (no reply)
+13:31:03.318      1.488 s  (our command)
+13:31:03.318   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:03.318   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:03.318   HTR (no reply)
+13:31:03.318      1.799 s  (our command)
+13:31:03.318   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:03.318   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:03.318   HTR (no reply)
+13:31:03.822      2.112 s  (our command)
+13:31:03.822   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:03.822   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:03.822   HTR (no reply)
+13:31:03.822      2.424 s  (our command)
+13:31:03.822   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:03.822   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:03.822   HTR (no reply)
+13:31:04.327      2.736 s  (our command)
+13:31:04.327   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:04.327   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:04.327   HTR (no reply)
+13:31:04.830      3.048 s  (our command)
+13:31:04.830   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:04.830   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:04.830   HTR (no reply)
+13:31:04.830      3.360 s  (our command)
+13:31:04.830   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:04.830   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:04.830   HTR (no reply)
+13:31:05.334      3.672 s  (our command)
+13:31:05.334   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:05.334   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:05.334   HTR (no reply)
+13:31:05.334      3.983 s  (our command)
+13:31:05.840   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:05.840   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:05.840   HTR (no reply)
+13:31:05.840      4.296 s  (our command)
+13:31:05.840   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:05.840   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:05.840   HTR (no reply)
+13:31:06.342      4.608 s  (our command)
+13:31:06.342   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:06.342   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:06.342   HTR (no reply)
+13:31:06.342      4.919 s  (our command)
+13:31:06.342   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:06.342   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:06.342   HTR (no reply)
+13:31:06.847      5.231 s  (our command)
+13:31:06.847   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:06.847   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:06.847   HTR (no reply)
+13:31:07.351      5.544 s  (our command)
+13:31:07.351   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:07.351   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:07.351   HTR (no reply)
+13:31:07.351      5.856 s  (our command)
+13:31:07.351   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:07.351   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:07.351   HTR (no reply)
+13:31:07.851      6.168 s  (our command)
+13:31:07.851   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:07.851   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:07.851   HTR (no reply)
+13:31:07.851 -- web page: http://heater.local/ or http://192.168.1.50/
+13:31:07.851 -- wifi up 192.168.1.50
+13:31:07.851      6.479 s  (our command)
+13:31:07.851   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:07.851   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:07.851   HTR (no reply)
+13:31:08.356      6.792 s  (our command)
+13:31:08.356   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:08.356   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:08.356   HTR (no reply)
+13:31:08.861      7.104 s  (our command)
+13:31:08.861   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:08.861   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:08.861   HTR (no reply)
+13:31:08.861      7.416 s  (our command)
+13:31:08.861   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:08.861   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:08.861   HTR (no reply)
+13:31:09.363      7.728 s  (our command)
+13:31:09.363   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:09.363   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:09.363   HTR (no reply)
+13:31:09.864      8.040 s  (our command)
+13:31:09.864   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:09.864   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:09.864   HTR (no reply)
+13:31:09.864      8.351 s  (our command)
+13:31:09.864   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:09.864   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:09.864   HTR (no reply)
+13:31:10.369      8.664 s  (our command)
+13:31:10.369   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:10.369   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:10.369   HTR (no reply)
+13:31:10.369      8.976 s  (our command)
+13:31:10.369   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:10.369   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:10.369   HTR (no reply)
+13:31:10.872      9.288 s  (our command)
+13:31:10.872   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:10.872   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:10.872   HTR (no reply)
+13:31:11.377      9.600 s  (our command)
+13:31:11.377   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:11.377   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:11.377   HTR (no reply)
+13:31:11.377      9.912 s  (our command)
+13:31:11.377   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:11.377   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:11.377   HTR (no reply)
+13:31:11.880     10.224 s  (our command)
+13:31:11.880   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:11.880   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:11.880   HTR (no reply)
+13:31:12.384     10.535 s  (our command)
+13:31:12.384   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:12.384   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:12.384   HTR (no reply)
+13:31:12.384     10.848 s  (our command)
+13:31:12.384   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:12.384   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:12.384   HTR (no reply)
+13:31:12.889     11.159 s  (our command)
+13:31:12.889   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:12.889   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:12.889   HTR (no reply)
+13:31:12.889     11.472 s  (our command)
+13:31:12.889   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:12.889   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:12.889   HTR (no reply)
+13:31:13.391     11.784 s  (our command)
+13:31:13.391   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:13.391   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:13.391   HTR (no reply)
+13:31:13.895     12.095 s  (our command)
+13:31:13.895   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:13.895   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:13.895   HTR (no reply)
+13:31:13.895     12.408 s  (our command)
+13:31:13.895   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:13.895   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:13.895   HTR (no reply)
+13:31:14.396     12.720 s  (our command)
+13:31:14.396   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:14.396   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:14.396   HTR (no reply)
+13:31:14.396     13.032 s  (our command)
+13:31:14.396   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:14.898   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:14.898   HTR (no reply)
+13:31:14.898     13.344 s  (our command)
+13:31:14.898   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:14.898   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:14.898   HTR (no reply)
+13:31:15.403     13.656 s  (our command)
+13:31:15.403   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:15.403   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:15.403   HTR (no reply)
+13:31:15.403     13.968 s  (our command)
+13:31:15.403   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:15.403   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:15.403   HTR (no reply)
+13:31:15.909     14.280 s  (our command)
+13:31:15.909   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:15.909   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:15.909   HTR (no reply)
+13:31:16.414     14.592 s  (our command)
+13:31:16.414   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:16.414   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:16.414   HTR (no reply)
+13:31:16.414     14.904 s  (our command)
+13:31:16.414   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:16.414   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:16.414   HTR (no reply)
+13:31:16.919     15.216 s  (our command)
+13:31:16.919   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:16.919   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:16.919   HTR (no reply)
+13:31:16.919     15.527 s  (our command)
+13:31:16.919   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:16.919   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:16.919   HTR (no reply)
+13:31:17.421     15.840 s  (our command)
+13:31:17.421   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:17.421   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:17.421   HTR (no reply)
+13:31:17.927     16.152 s  (our command)
+13:31:17.927   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:17.927   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:17.927   HTR (no reply)
+13:31:17.927     16.464 s  (our command)
+13:31:17.927   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:17.927   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:17.927   HTR (no reply)
+13:31:18.431     16.776 s  (our command)
+13:31:18.431   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:18.431   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:18.431   HTR (no reply)
+13:31:18.936     17.088 s  (our command)
+13:31:18.936   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:18.936   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:18.936   HTR (no reply)
+13:31:18.936     17.400 s  (our command)
+13:31:18.936   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:18.936   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:18.936   HTR (no reply)
+13:31:19.441     17.712 s  (our command)
+13:31:19.441   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:19.441   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:19.441   HTR (no reply)
+13:31:19.441     18.024 s  (our command)
+13:31:19.441   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:19.441   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:19.441   HTR (no reply)
+13:31:19.943     18.336 s  (our command)
+13:31:19.943   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:19.943   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:19.943   HTR (no reply)
+13:31:20.447     18.648 s  (our command)
+13:31:20.447   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:20.447   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:20.447   HTR (no reply)
+13:31:20.447     18.960 s  (our command)
+13:31:20.447   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:20.447   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:20.447   HTR (no reply)
+13:31:20.948     19.272 s  (our command)
+13:31:20.948   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:20.948   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:20.948   HTR (no reply)
+13:31:20.948     19.584 s  (our command)
+13:31:20.948   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:21.449   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:21.449   HTR (no reply)
+13:31:21.449     19.896 s  (our command)
+13:31:21.449   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:21.449   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:21.449   HTR (no reply)
+13:31:21.954     20.208 s  (our command)
+13:31:21.954   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:21.954   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:21.954   HTR (no reply)
+13:31:21.954     20.520 s  (our command)
+13:31:21.954   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:21.954   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:21.954   HTR (no reply)
+13:31:22.455     20.831 s  (our command)
+13:31:22.455   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:22.455   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:22.455   HTR (no reply)
+13:31:22.957     21.143 s  (our command)
+13:31:22.957   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:22.957   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:22.957   HTR (no reply)
+13:31:22.957     21.456 s  (our command)
+13:31:22.957   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:22.957   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:22.957   HTR (no reply)
+13:31:23.459     21.768 s  (our command)
+13:31:23.459   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:23.459   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:23.459   HTR (no reply)
+13:31:23.459     22.080 s  (our command)
+13:31:23.459   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:23.459   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:23.459   HTR (no reply)
+13:31:23.963     22.392 s  (our command)
+13:31:23.963   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:23.963   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:23.963   HTR (no reply)
+13:31:24.469     22.703 s  (our command)
+13:31:24.469   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:24.469   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:24.469   HTR (no reply)
+13:31:24.469     23.016 s  (our command)
+13:31:24.469   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:24.469   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:24.469   HTR (no reply)
+13:31:24.972     23.328 s  (our command)
+13:31:24.972   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:24.972   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:24.972   HTR (no reply)
+13:31:25.474     23.640 s  (our command)
+13:31:25.474   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:25.474   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:25.474   HTR (no reply)
+13:31:25.474     23.952 s  (our command)
+13:31:25.474   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:25.474   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:25.474   HTR (no reply)
+13:31:25.977     24.264 s  (our command)
+13:31:25.977   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:25.977   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:25.977   HTR (no reply)
+13:31:25.977     24.576 s  (our command)
+13:31:25.977   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:25.977   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:25.977   HTR (no reply)
+13:31:26.482     24.888 s  (our command)
+13:31:26.482   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:26.482   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:26.482   HTR (no reply)
+13:31:26.986     25.199 s  (our command)
+13:31:26.986   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:26.986   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:26.986   HTR (no reply)
+13:31:26.986     25.512 s  (our command)
+13:31:26.986   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:26.986   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:26.986   HTR (no reply)
+13:31:27.488     25.824 s  (our command)
+13:31:27.488   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:27.488   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:27.488   HTR (no reply)
+13:31:27.488     26.136 s  (our command)
+13:31:27.993   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:27.993   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:27.993   HTR (no reply)
+13:31:27.993     26.448 s  (our command)
+13:31:27.993   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:27.993   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:27.993   HTR (no reply)
+13:31:28.499     26.760 s  (our command)
+13:31:28.499   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:28.499   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:28.499   HTR (no reply)
+13:31:28.499     27.072 s  (our command)
+13:31:28.499   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:28.499   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:28.499   HTR (no reply)
+13:31:29.001     27.384 s  (our command)
+13:31:29.001   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:29.001   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:29.001   HTR (no reply)
+13:31:29.505     27.696 s  (our command)
+13:31:29.505   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:29.505   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:29.505   HTR (no reply)
+13:31:29.505     28.008 s  (our command)
+13:31:29.505   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:29.505   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:29.505   HTR (no reply)
+13:31:30.007     28.320 s  (our command)
+13:31:30.007   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:30.007   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:30.007   HTR (no reply)
+13:31:30.007     28.632 s  (our command)
+13:31:30.007   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:30.007   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:30.007   HTR (no reply)
+13:31:30.512     28.944 s  (our command)
+13:31:30.512   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:30.512   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:30.512   HTR (no reply)
+13:31:31.013     29.255 s  (our command)
+13:31:31.013   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:31.013   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:31.013   HTR (no reply)
+13:31:31.013     29.567 s  (our command)
+13:31:31.013   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:31.013   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:31.013   HTR (no reply)
+13:31:31.517     29.879 s  (our command)
+13:31:31.517   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:31.517   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:31.517   HTR (no reply)
+13:31:32.023     30.191 s  (our command)
+13:31:32.023   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:32.023   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:32.023   HTR (no reply)
+13:31:32.023     30.504 s  (our command)
+13:31:32.023   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:32.023   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:32.023   HTR (no reply)
+13:31:32.527     30.816 s  (our command)
+13:31:32.527   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:32.527   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:32.527   HTR (no reply)
+13:31:32.527     31.128 s  (our command)
+13:31:32.527   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:32.527   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:32.527   HTR (no reply)
+13:31:33.030     31.440 s  (our command)
+13:31:33.030   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:33.030   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:33.030   HTR (no reply)
+13:31:33.535     31.752 s  (our command)
+13:31:33.535   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:33.535   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:33.535   HTR (no reply)
+13:31:33.535     32.064 s  (our command)
+13:31:33.535   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:33.535   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:33.535   HTR (no reply)
+13:31:34.039     32.375 s  (our command)
+13:31:34.039   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:34.039   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:34.039   HTR (no reply)
+13:31:34.039     32.688 s  (our command)
+13:31:34.544   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:34.544   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:34.544   HTR (no reply)
+13:31:34.544     32.999 s  (our command)
+13:31:34.544   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:34.544   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:34.544   HTR (no reply)
+13:31:35.048     33.312 s  (our command)
+13:31:35.048   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:35.048   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:35.048   HTR (no reply)
+13:31:35.048     33.624 s  (our command)
+13:31:35.048   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:35.048   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:35.048   HTR (no reply)
+13:31:35.553     33.936 s  (our command)
+13:31:35.553   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:35.553   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:35.553   HTR (no reply)
+13:31:36.059     34.248 s  (our command)
+13:31:36.059   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:36.059   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:36.059   HTR (no reply)
+13:31:36.059     34.560 s  (our command)
+13:31:36.059   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:36.059   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:36.059   HTR (no reply)
+13:31:36.560     34.872 s  (our command)
+13:31:36.560   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:36.560   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:36.560   HTR (no reply)
+13:31:36.560     35.184 s  (our command)
+13:31:36.560   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:36.560   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:36.560   HTR (no reply)
+13:31:37.064     35.504 s  (our command)
+13:31:37.064   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:37.064   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:37.064   HTR (no reply)
+13:31:37.570     35.817 s  (our command)
+13:31:37.570   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:37.570   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:37.570   HTR (no reply)
+13:31:37.570     36.128 s  (our command)
+13:31:37.570   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:37.570   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:37.570   HTR (no reply)
+13:31:38.072     36.441 s  (our command)
+13:31:38.072   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:38.072   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:38.072   HTR (no reply)
+13:31:38.577     36.753 s  (our command)
+13:31:38.577   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:38.577   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:38.577   HTR (no reply)
+13:31:38.577     37.065 s  (our command)
+13:31:38.577   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:38.577   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:38.577   HTR (no reply)
+13:31:39.081     37.377 s  (our command)
+13:31:39.081   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:39.081   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:39.081   HTR (no reply)
+13:31:39.081     37.689 s  (our command)
+13:31:39.081   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:39.081   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:39.081   HTR (no reply)
+13:31:39.586     38.001 s  (our command)
+13:31:39.586   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:39.586   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:39.586   HTR (no reply)
+13:31:40.092     38.312 s  (our command)
+13:31:40.092   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:40.092   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:40.092   HTR (no reply)
+13:31:40.092     38.625 s  (our command)
+13:31:40.092   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:40.092   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:40.092   HTR (no reply)
+13:31:40.597     38.937 s  (our command)
+13:31:40.597   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:40.597   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:40.597   HTR (no reply)
+13:31:41.098     39.249 s  (our command)
+13:31:41.098   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:41.098   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:41.098   HTR (no reply)
+13:31:41.098     39.561 s  (our command)
+13:31:41.098   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:41.098   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:41.098   HTR (no reply)
+13:31:41.599     39.873 s  (our command)
+13:31:41.599   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:41.599   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:41.599   HTR (no reply)
+13:31:41.599     40.185 s  (our command)
+13:31:41.599   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:41.599   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:41.599   HTR (no reply)
+13:31:42.104     40.497 s  (our command)
+13:31:42.104   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:42.104   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:42.104   HTR (no reply)
+13:31:42.606     40.809 s  (our command)
+13:31:42.606   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:42.606   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:42.606   HTR (no reply)
+13:31:42.606     41.121 s  (our command)
+13:31:42.606   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:42.606   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:42.606   HTR (no reply)
+13:31:43.107     41.433 s  (our command)
+13:31:43.107   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:43.107   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:43.107   HTR (no reply)
+13:31:43.107     41.745 s  (our command)
+13:31:43.107   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:43.612   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:43.612   HTR (no reply)
+13:31:43.612     42.057 s  (our command)
+13:31:43.612   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:43.612   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:43.612   HTR (no reply)
+13:31:44.114     42.369 s  (our command)
+13:31:44.114   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:44.114   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:44.114   HTR (no reply)
+13:31:44.114     42.681 s  (our command)
+13:31:44.114   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:44.114   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:44.114   HTR (no reply)
+13:31:44.620     42.992 s  (our command)
+13:31:44.620   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:44.620   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:44.620   HTR (no reply)
+13:31:45.122     43.305 s  (our command)
+13:31:45.122   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:45.122   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:45.122   HTR (no reply)
+13:31:45.122     43.617 s  (our command)
+13:31:45.122   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:45.122   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:45.122   HTR (no reply)
+13:31:45.623     43.929 s  (our command)
+13:31:45.623   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:45.623   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:45.623   HTR (no reply)
+13:31:45.623     44.241 s  (our command)
+13:31:45.623   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:45.623   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:45.623   HTR (no reply)
+13:31:46.129     44.553 s  (our command)
+13:31:46.129   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:46.129   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:46.129   HTR (no reply)
+13:31:46.630     44.865 s  (our command)
+13:31:46.630   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:46.630   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:46.630   HTR (no reply)
+13:31:46.630     45.177 s  (our command)
+13:31:46.630   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:46.630   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:46.630   HTR (no reply)
+13:31:47.132     45.489 s  (our command)
+13:31:47.132   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:47.132   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:47.132   HTR (no reply)
+13:31:47.637     45.801 s  (our command)
+13:31:47.637   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:47.637   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:47.637   HTR (no reply)
+13:31:47.637     46.113 s  (our command)
+13:31:47.637   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:47.637   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:47.637   HTR (no reply)
+13:31:48.139     46.425 s  (our command)
+13:31:48.139   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:48.139   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:48.139   HTR (no reply)
+13:31:48.139     46.737 s  (our command)
+13:31:48.139   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:48.139   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:48.139   HTR (no reply)
+13:31:48.644     47.048 s  (our command)
+13:31:48.644   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:48.644   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:48.644   HTR (no reply)
+13:31:49.147     47.361 s  (our command)
+13:31:49.147   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:49.147   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:49.147   HTR (no reply)
+13:31:49.147     47.673 s  (our command)
+13:31:49.147   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:49.147   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:49.147   HTR (no reply)
+13:31:49.650     47.984 s  (our command)
+13:31:49.650   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:49.650   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:49.650   HTR (no reply)
+13:31:49.650     48.297 s  (our command)
+13:31:50.155   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:50.155   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:50.155   HTR (no reply)
+13:31:50.155     48.609 s  (our command)
+13:31:50.155   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:50.155   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:50.155   HTR (no reply)
+13:31:50.657     48.920 s  (our command)
+13:31:50.657   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:50.657   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:50.657   HTR (no reply)
+13:31:50.657     49.233 s  (our command)
+13:31:50.657   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:50.657   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:50.657   HTR (no reply)
+13:31:51.158     49.544 s  (our command)
+13:31:51.158   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:51.158   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:51.158   HTR (no reply)
+13:31:51.664     49.857 s  (our command)
+13:31:51.664   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:51.664   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:51.664   HTR (no reply)
+13:31:51.664     50.169 s  (our command)
+13:31:51.664   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:51.664   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:51.664   HTR (no reply)
+13:31:52.165     50.481 s  (our command)
+13:31:52.165   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:52.165   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:52.165   HTR (no reply)
+13:31:52.165     50.792 s  (our command)
+13:31:52.165   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:52.165   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:52.165   HTR (no reply)
+13:31:52.667     51.105 s  (our command)
+13:31:52.667   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:52.667   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:52.667   HTR (no reply)
+13:31:53.172     51.417 s  (our command)
+13:31:53.172   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:53.172   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:53.172   HTR (no reply)
+13:31:53.172     51.729 s  (our command)
+13:31:53.172   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:53.172   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:53.172   HTR (no reply)
+13:31:53.675     52.041 s  (our command)
+13:31:53.675   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:53.675   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:53.675   HTR (no reply)
+13:31:54.175     52.353 s  (our command)
+13:31:54.175   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:54.175   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:54.175   HTR (no reply)
+13:31:54.175     52.664 s  (our command)
+13:31:54.175   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:54.175   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:54.175   HTR (no reply)
+13:31:54.680     52.977 s  (our command)
+13:31:54.680   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:54.680   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:54.680   HTR (no reply)
+13:31:54.680     53.288 s  (our command)
+13:31:54.680   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:54.680   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:54.680   HTR (no reply)
+13:31:55.180     53.601 s  (our command)
+13:31:55.180   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:55.180   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:55.180   HTR (no reply)
+13:31:55.686     53.912 s  (our command)
+13:31:55.686   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:55.686   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:55.686   HTR (no reply)
+13:31:55.686     54.225 s  (our command)
+13:31:55.686   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:55.686   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:55.686   HTR (no reply)
+13:31:56.189     54.537 s  (our command)
+13:31:56.189   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:56.189   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:56.189   HTR (no reply)
+13:31:56.693     54.849 s  (our command)
+13:31:56.693   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:56.693   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:56.693   HTR (no reply)
+13:31:56.693     55.161 s  (our command)
+13:31:56.693   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:56.693   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:56.693   HTR (no reply)
+13:31:57.198     55.473 s  (our command)
+13:31:57.198   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:57.198   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:57.198   HTR (no reply)
+13:31:57.198     55.785 s  (our command)
+13:31:57.198   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:57.198   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:57.198   HTR (no reply)
+13:31:57.704     56.097 s  (our command)
+13:31:57.704   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:57.704   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:57.704   HTR (no reply)
+13:31:58.210     56.409 s  (our command)
+13:31:58.210   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:58.210   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:58.210   HTR (no reply)
+13:31:58.210     56.721 s  (our command)
+13:31:58.210   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:58.210   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:58.210   HTR (no reply)
+13:31:58.710     57.032 s  (our command)
+13:31:58.710   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:58.710   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:58.710   HTR (no reply)
+13:31:58.710     57.345 s  (our command)
+13:31:58.710   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:59.214   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:59.214   HTR (no reply)
+13:31:59.214     57.656 s  (our command)
+13:31:59.214   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:59.214   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:59.214   HTR (no reply)
+13:31:59.719     57.969 s  (our command)
+13:31:59.719   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:59.719   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:59.719   HTR (no reply)
+13:31:59.719     58.281 s  (our command)
+13:31:59.719   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:31:59.719   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:31:59.719   HTR (no reply)
+13:32:00.224     58.593 s  (our command)
+13:32:00.224   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:00.224   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:00.224   HTR (no reply)
+13:32:00.726     58.904 s  (our command)
+13:32:00.726   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:00.726   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:00.726   HTR (no reply)
+13:32:00.726     59.217 s  (our command)
+13:32:00.726   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:00.726   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:00.726   HTR (no reply)
+13:32:01.230     59.529 s  (our command)
+13:32:01.230   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:01.230   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:01.230   HTR (no reply)
+13:32:01.230 -- stats: bytes=141335 ctl=0 htr=0 ctl-without-reply=0 htr-without-ctl=0 crc-fails=0 skipped-bytes=0 ctl-period=0ms uart-errors: frame=0 parity=0 break=2179 overflow=0
+13:32:01.230 -- splunk: wifi=up ip=192.168.1.50 rssi=-58 clock=ntp hec_sent=2 hec_failed_posts=0 last_http=200 queued=0 dropped=0 rate=limited
+13:32:01.230     59.841 s  (our command)
+13:32:01.230   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:01.230   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:01.230   HTR (no reply)
+13:32:01.733     60.153 s  (our command)
+13:32:01.733   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:01.733   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:01.733   HTR (no reply)
+13:32:02.239     60.465 s  (our command)
+13:32:02.239   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:02.239   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:02.239   HTR (no reply)
+13:32:02.239     60.777 s  (our command)
+13:32:02.239   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:02.239   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:02.239   HTR (no reply)
+13:32:02.744     61.088 s  (our command)
+13:32:02.744   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:02.744   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:02.744   HTR (no reply)
+13:32:03.249     61.401 s  (our command)
+13:32:03.249   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:03.249   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:03.249   HTR (no reply)
+13:32:03.249     61.713 s  (our command)
+13:32:03.249   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:03.249   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:03.249   HTR (no reply)
+13:32:03.755     62.025 s  (our command)
+13:32:03.755   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:03.755   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:03.755   HTR (no reply)
+13:32:03.755     62.337 s  (our command)
+13:32:03.755   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:03.755   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:03.755   HTR (no reply)
+13:32:04.255     62.649 s  (our command)
+13:32:04.255   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:04.255   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:04.255   HTR (no reply)
+13:32:04.761     62.961 s  (our command)
+13:32:04.761   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:04.761   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:04.761   HTR (no reply)
+13:32:04.761     63.272 s  (our command)
+13:32:04.761   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:04.761   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:04.761   HTR (no reply)
+13:32:05.261     63.585 s  (our command)
+13:32:05.261   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:05.261   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:05.261   HTR (no reply)
+13:32:05.261     63.897 s  (our command)
+13:32:05.261   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:05.764   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:05.764   HTR (no reply)
+13:32:05.764     64.209 s  (our command)
+13:32:05.764   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:05.764   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:05.764   HTR (no reply)
+13:32:06.266     64.521 s  (our command)
+13:32:06.266   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:06.266   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:06.266   HTR (no reply)
+13:32:06.266     64.833 s  (our command)
+13:32:06.266   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:06.266   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:06.266   HTR (no reply)
+13:32:06.771     65.145 s  (our command)
+13:32:06.771   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:06.771   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:06.771   HTR (no reply)
+13:32:07.273     65.457 s  (our command)
+13:32:07.273   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:07.273   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:07.273   HTR (no reply)
+13:32:07.273     65.769 s  (our command)
+13:32:07.273   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:07.273   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:07.273   HTR (no reply)
+13:32:07.775     66.081 s  (our command)
+13:32:07.775   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:07.775   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:07.775   HTR (no reply)
+13:32:07.775     66.393 s  (our command)
+13:32:07.775   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:07.775   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:07.775   HTR (no reply)
+13:32:08.276     66.705 s  (our command)
+13:32:08.276   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:08.276   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:08.276   HTR (no reply)
+13:32:08.781     67.017 s  (our command)
+13:32:08.781   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:08.781   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:08.781   HTR (no reply)
+13:32:08.781     67.329 s  (our command)
+13:32:08.781   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:08.781   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:08.781   HTR (no reply)
+13:32:09.287     67.641 s  (our command)
+13:32:09.287   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:09.287   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:09.287   HTR (no reply)
+13:32:09.792     67.953 s  (our command)
+13:32:09.792   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:09.792   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:09.792   HTR (no reply)
+13:32:09.792     68.265 s  (our command)
+13:32:09.792   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:09.792   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:09.792   HTR (no reply)
+13:32:10.298     68.579 s  (our command)
+13:32:10.298   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:10.298   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:10.298   HTR (no reply)
+13:32:10.298     68.891 s  (our command)
+13:32:10.298   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:10.298   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:10.298   HTR (no reply)
+13:32:10.800     69.203 s  (our command)
+13:32:10.800   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:10.800   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:10.800   HTR (no reply)
+13:32:11.302     69.515 s  (our command)
+13:32:11.302   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:11.302   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:11.302   HTR (no reply)
+13:32:11.302     69.826 s  (our command)
+13:32:11.302   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:11.302   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:11.302   HTR (no reply)
+13:32:11.803     70.139 s  (our command)
+13:32:11.803   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:11.803   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:11.803   HTR (no reply)
+13:32:11.803     70.451 s  (our command)
+13:32:12.306   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:12.306   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:12.306   HTR (no reply)
+13:32:12.306     70.763 s  (our command)
+13:32:12.306   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:12.306   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:12.306   HTR (no reply)
+13:32:12.808     71.075 s  (our command)
+13:32:12.808   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:12.808   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:12.808   HTR (no reply)
+13:32:12.808     71.387 s  (our command)
+13:32:12.808   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:12.808   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:12.808   HTR (no reply)
+13:32:13.314     71.699 s  (our command)
+13:32:13.314   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:13.314   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:13.314   HTR (no reply)
+13:32:13.819     72.011 s  (our command)
+13:32:13.819   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:13.819   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:13.819   HTR (no reply)
+13:32:13.819     72.323 s  (our command)
+13:32:13.819   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:13.819   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:13.819   HTR (no reply)
+13:32:14.320     72.635 s  (our command)
+13:32:14.320   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:14.320   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:14.320   HTR (no reply)
+13:32:14.320     72.947 s  (our command)
+13:32:14.320   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:14.320   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:14.320   HTR (no reply)
+13:32:14.826     73.259 s  (our command)
+13:32:14.826   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:14.826   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:14.826   HTR (no reply)
+13:32:15.331     73.571 s  (our command)
+13:32:15.331   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:15.331   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:15.331   HTR (no reply)
+13:32:15.331     73.883 s  (our command)
+13:32:15.331   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:15.331   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:15.331   HTR (no reply)
+13:32:15.838     74.195 s  (our command)
+13:32:15.838   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:15.838   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:15.838   HTR (no reply)
+13:32:16.343     74.507 s  (our command)
+13:32:16.343   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:16.343   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:16.343   HTR (no reply)
+13:32:16.343     74.819 s  (our command)
+13:32:16.343   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:16.343   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:16.343   HTR (no reply)
+13:32:16.847     75.131 s  (our command)
+13:32:16.847   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:16.847   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:16.847   HTR (no reply)
+13:32:16.847     75.443 s  (our command)
+13:32:16.847   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:16.847   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:16.847   HTR (no reply)
+13:32:17.353     75.755 s  (our command)
+13:32:17.353   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:17.353   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:17.353   HTR (no reply)
+13:32:17.855     76.067 s  (our command)
+13:32:17.855   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:17.855   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:17.855   HTR (no reply)
+13:32:17.855     76.379 s  (our command)
+13:32:17.855   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:17.855   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:17.855   HTR (no reply)
+13:32:18.355     76.691 s  (our command)
+13:32:18.355   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:18.355   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:18.355   HTR (no reply)
+13:32:18.355     77.003 s  (our command)
+13:32:18.861   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:18.861   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:18.861   HTR (no reply)
+13:32:18.861     77.315 s  (our command)
+13:32:18.861   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:18.861   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:18.861   HTR (no reply)
+13:32:19.366     77.627 s  (our command)
+13:32:19.366   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:19.366   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:19.366   HTR (no reply)
+13:32:19.366     77.939 s  (our command)
+13:32:19.366   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:19.366   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:19.366   HTR (no reply)
+13:32:19.872     78.251 s  (our command)
+13:32:19.872   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:19.872   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:19.872   HTR (no reply)
+13:32:20.378     78.563 s  (our command)
+13:32:20.378   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:20.378   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:20.378   HTR (no reply)
+13:32:20.378     78.875 s  (our command)
+13:32:20.378   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:20.378   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:20.378   HTR (no reply)
+13:32:20.881     79.187 s  (our command)
+13:32:20.881   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:20.881   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:20.881   HTR (no reply)
+13:32:20.881     79.499 s  (our command)
+13:32:20.881   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:20.881   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:20.881   HTR 76 16 00 00 00 86 00 00 00 00 00 00 00 00 00 04 00 00 C8 11 64 00 D9 3D
+13:32:20.881   HTR state=0 Off | err=no error (b3=0) | supply=13.4V fan=0rpm 0.0V | hx=0C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:21.385     79.811 s  (our command)
+13:32:21.385   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:21.385   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:21.385   HTR 76 16 00 00 00 86 00 00 00 00 00 00 00 00 00 04 00 00 C8 11 64 00 D9 3D
+13:32:21.385   HTR state=0 Off | err=no error (b3=0) | supply=13.4V fan=0rpm 0.0V | hx=0C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:21.385     80.123 s  (our command)
+13:32:21.385   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:21.385   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:21.385   HTR 76 16 00 00 00 86 00 00 00 00 00 00 00 00 00 04 00 00 C8 11 64 00 D9 3D
+13:32:21.385   HTR state=0 Off | err=no error (b3=0) | supply=13.4V fan=0rpm 0.0V | hx=0C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:21.890     80.435 s  (our command)
+13:32:21.890   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:21.890   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:21.890   HTR (no reply)
+13:32:22.396     80.747 s  (our command)
+13:32:22.396   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:22.396   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:22.396   HTR 76 16 00 00 00 87 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 01 26
+13:32:22.396   HTR state=0 Off | err=no error (b3=0) | supply=13.5V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:22.396     81.059 s  (our command)
+13:32:22.396   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:22.396   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:22.396   HTR 76 16 00 00 00 87 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 01 26
+13:32:22.396   HTR state=0 Off | err=no error (b3=0) | supply=13.5V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:22.897     81.371 s  (our command)
+13:32:22.897   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:22.897   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:22.897   HTR 76 16 00 00 00 87 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 01 26
+13:32:22.897   HTR state=0 Off | err=no error (b3=0) | supply=13.5V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:22.897     81.683 s  (our command)
+13:32:22.897   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:23.400   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:23.400   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:23.400   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:23.400     81.995 s  (our command)
+13:32:23.400   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:23.400   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:23.400   HTR 76 16 00 00 00 4D 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 9F 50
+13:32:23.400   HTR state=0 Off | err=no error (b3=0) | supply=7.7V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:23.905     82.307 s  (our command)
+13:32:23.905   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:23.905   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:23.905   HTR (no reply)
+13:32:24.411     82.619 s  (our command)
+13:32:24.411   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:24.411   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:24.411   HTR (no reply)
+13:32:24.411     82.931 s  (our command)
+13:32:24.411   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:24.411   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:24.411   HTR (no reply)
+13:32:24.912     83.243 s  (our command)
+13:32:24.912   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:24.912   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:24.912   HTR (no reply)
+13:32:24.912     83.555 s  (our command)
+13:32:25.416   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:25.416   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:25.416   HTR (no reply)
+13:32:25.416     83.867 s  (our command)
+13:32:25.416   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:25.416   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:25.416   HTR (no reply)
+13:32:25.922     84.179 s  (our command)
+13:32:25.922   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:25.922   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:25.922   HTR (no reply)
+13:32:25.922     84.491 s  (our command)
+13:32:25.922   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:25.922   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:25.922   HTR (no reply)
+13:32:26.428     84.803 s  (our command)
+13:32:26.428   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:26.428   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:26.428   HTR (no reply)
+13:32:26.929     85.115 s  (our command)
+13:32:26.929   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:26.929   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:26.929   HTR (no reply)
+13:32:26.929     85.427 s  (our command)
+13:32:26.929   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:26.929   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:26.929   HTR (no reply)
+13:32:27.430     85.739 s  (our command)
+13:32:27.430   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:27.430   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:27.430   HTR (no reply)
+13:32:27.430     86.051 s  (our command)
+13:32:27.430   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:27.430   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:27.430   HTR (no reply)
+13:32:27.932     86.363 s  (our command)
+13:32:27.932   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:27.932   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:27.932   HTR (no reply)
+13:32:27.932     86.675 s  (our command)
+13:32:27.932   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:27.932   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:27.932   HTR 76 16 00 00 00 87 00 00 00 00 00 00 00 00 00 04 00 00 C8 11 64 00 49 6C
+13:32:27.932   HTR state=0 Off | err=no error (b3=0) | supply=13.5V fan=0rpm 0.0V | hx=0C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:28.438     86.987 s  (our command)
+13:32:28.438   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:28.438   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:28.438   HTR 76 16 00 00 00 86 00 00 00 00 00 00 00 00 00 04 00 00 C8 11 64 00 D9 3D
+13:32:28.438   HTR state=0 Off | err=no error (b3=0) | supply=13.4V fan=0rpm 0.0V | hx=0C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:28.944     87.299 s  (our command)
+13:32:28.944   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:28.944   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:28.944   HTR 76 16 00 00 00 85 00 00 00 00 00 00 00 00 00 04 00 00 C8 11 64 00 29 CD
+13:32:28.944   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=0C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:28.944     87.611 s  (our command)
+13:32:28.944   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:28.944   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:28.944   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:28.944   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:29.444     87.923 s  (our command)
+13:32:29.444   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:29.444   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:29.444   HTR (no reply)
+13:32:29.444     88.235 s  (our command)
+13:32:29.948   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:29.948   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:29.948   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:29.948   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:29.948     88.547 s  (our command)
+13:32:29.948   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:29.948   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:29.948   HTR (no reply)
+13:32:30.449     88.859 s  (our command)
+13:32:30.449   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:30.449   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:30.449   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:30.449   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:30.449     89.171 s  (our command)
+13:32:30.449   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:30.449   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:30.449   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 03 00 00 C8 11 64 00 A1 F1
+13:32:30.449   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:30.955     89.483 s  (our command)
+13:32:30.955   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:30.955   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:30.955   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:30.955   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:31.461     89.795 s  (our command)
+13:32:31.461   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:31.461   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:31.461   HTR (no reply)
+13:32:31.461     90.107 s  (our command)
+13:32:31.461   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:31.461   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:31.461   HTR 76 16 00 00 00 86 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 91 77
+13:32:31.461   HTR state=0 Off | err=no error (b3=0) | supply=13.4V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:31.965     90.419 s  (our command)
+13:32:31.965   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:31.965   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:31.965   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:31.965   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:32.470     90.731 s  (our command)
+13:32:32.470   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:32.470   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:32.470   HTR (no reply)
+13:32:32.470     91.043 s  (our command)
+13:32:32.470   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:32.470   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:32.470   HTR (no reply)
+13:32:32.975     91.355 s  (our command)
+13:32:32.975   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:32.975   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:32.975   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:32.975   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:32.975     91.667 s  (our command)
+13:32:32.975   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:32.975   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:32.975   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:32.975   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:33.480     91.979 s  (our command)
+13:32:33.480   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:33.480   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:33.480   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:33.480   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:33.981     92.291 s  (our command)
+13:32:33.981   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:33.981   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:33.981   HTR (no reply)
+13:32:33.981     92.603 s  (our command)
+13:32:33.981   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:33.981   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:33.981   HTR (no reply)
+13:32:34.484     92.915 s  (our command)
+13:32:34.484   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:34.484   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:34.484   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:34.484   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:34.484     93.227 s  (our command)
+13:32:34.484   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:34.484   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:34.484   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:34.484   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:34.989     93.539 s  (our command)
+13:32:34.989   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:34.989   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:34.989   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:34.989   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:35.492     93.851 s  (our command)
+13:32:35.492   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:35.492   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:35.492   HTR (no reply)
+13:32:35.492     94.163 s  (our command)
+13:32:35.492   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:35.492   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:35.492   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:35.492   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:35.994     94.475 s  (our command)
+13:32:35.994   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:35.994   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:35.994   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:35.994   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:36.498     94.787 s  (our command)
+13:32:36.498   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:36.498   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:36.498   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:36.498   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:36.498     95.099 s  (our command)
+13:32:36.498   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:36.498   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:36.498   HTR (no reply)
+13:32:37.003     95.411 s  (our command)
+13:32:37.003   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:37.003   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:37.003   HTR (no reply)
+13:32:37.506     95.723 s  (our command)
+13:32:37.506   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:37.506   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:37.506   HTR (no reply)
+13:32:37.506     96.035 s  (our command)
+13:32:37.506   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:37.506   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:37.506   HTR (no reply)
+13:32:38.008     96.347 s  (our command)
+13:32:38.008   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:38.008   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:38.008   HTR (no reply)
+13:32:38.008     96.659 s  (our command)
+13:32:38.008   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:38.008   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:38.008   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:38.008   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:38.509     96.971 s  (our command)
+13:32:38.509   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:38.509   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:38.509   HTR (no reply)
+13:32:39.014     97.283 s  (our command)
+13:32:39.014   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:39.014   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:39.014   HTR (no reply)
+13:32:39.014     97.595 s  (our command)
+13:32:39.014   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:39.014   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:39.014   HTR (no reply)
+13:32:39.519     97.907 s  (our command)
+13:32:39.519   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:39.519   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:39.519   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:39.519   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:40.025     98.219 s  (our command)
+13:32:40.025   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:40.025   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:40.025   HTR (no reply)
+13:32:40.025     98.531 s  (our command)
+13:32:40.025   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:40.025   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:40.025   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:40.025   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:40.529     98.843 s  (our command)
+13:32:40.529   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:40.529   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:40.529   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 03 00 00 C8 11 64 00 A1 F1
+13:32:40.529   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:40.529     99.155 s  (our command)
+13:32:40.529   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:40.529   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:40.529   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:40.529   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:41.030     99.473 s  (our command)
+13:32:41.030   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:41.030   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:41.030   HTR (no reply)
+13:32:41.030     99.786 s  (our command)
+13:32:41.030   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:41.030   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:41.030   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:41.535   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:41.535    100.098 s  (our command)
+13:32:41.535   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:41.535   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:41.535   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:41.535   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:42.036    100.410 s  (our command)
+13:32:42.036   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:42.036   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:42.036   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:42.036   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:42.036    100.722 s  (our command)
+13:32:42.036   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:42.036   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:42.036   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:42.036   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:42.540    101.034 s  (our command)
+13:32:42.540   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:42.540   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:42.540   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:42.540   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:43.041    101.346 s  (our command)
+13:32:43.041   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:43.041   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:43.041   HTR (no reply)
+13:32:43.041    101.658 s  (our command)
+13:32:43.041   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:43.041   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:43.041   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:43.041   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:43.546    101.970 s  (our command)
+13:32:43.546   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:43.546   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:43.546   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 03 00 00 C8 11 64 00 A1 F1
+13:32:43.546   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:44.050    102.282 s  (our command)
+13:32:44.050   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:44.050   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:44.050   HTR (no reply)
+13:32:44.050    102.594 s  (our command)
+13:32:44.050   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:44.050   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:44.050   HTR (no reply)
+13:32:44.555    102.906 s  (our command)
+13:32:44.555   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:44.555   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:44.555   HTR (no reply)
+13:32:45.055    103.218 s  (our command)
+13:32:45.055   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:45.055   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:45.055   HTR (no reply)
+13:32:45.055    103.530 s  (our command)
+13:32:45.055   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:45.055   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:45.055   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:45.055   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:45.561    103.842 s  (our command)
+13:32:45.561   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:45.561   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:45.561   HTR (no reply)
+13:32:45.561    104.154 s  (our command)
+13:32:45.561   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:45.561   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:45.561   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:45.561   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:46.064    104.466 s  (our command)
+13:32:46.064   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:46.064   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:46.064   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:46.064   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:46.064    104.778 s  (our command)
+13:32:46.064   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:46.064   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:46.064   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:46.064   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:46.566    105.090 s  (our command)
+13:32:46.566   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:46.566   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:46.566   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:46.566   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:47.067    105.402 s  (our command)
+13:32:47.067   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:47.067   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:47.067   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:47.067   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:47.067    105.714 s  (our command)
+13:32:47.573   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:47.573   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:47.573   HTR (no reply)
+13:32:47.573    106.026 s  (our command)
+13:32:47.573   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:47.573   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:47.573   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:47.573   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:48.078    106.338 s  (our command)
+13:32:48.078   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:48.078   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:48.078   HTR (no reply)
+13:32:48.078    106.650 s  (our command)
+13:32:48.078   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:48.078   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:48.078   HTR (no reply)
+13:32:48.581    106.962 s  (our command)
+13:32:48.581   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:48.581   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:48.581   HTR (no reply)
+13:32:48.581    107.274 s  (our command)
+13:32:48.581   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:48.581   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:48.581   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:48.581   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:49.087    107.586 s  (our command)
+13:32:49.087   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:49.087   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:49.087   HTR (no reply)
+13:32:49.593    107.898 s  (our command)
+13:32:49.593   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:49.593   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:49.593   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:49.593   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:49.593    108.210 s  (our command)
+13:32:49.593   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:49.593   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:49.593   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:49.593   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:50.097    108.522 s  (our command)
+13:32:50.097   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:50.097   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:50.097   HTR (no reply)
+13:32:50.602    108.834 s  (our command)
+13:32:50.602   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:50.602   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:50.602   HTR (no reply)
+13:32:50.602    109.146 s  (our command)
+13:32:50.602   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:50.602   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:50.602   HTR (no reply)
+13:32:51.106    109.458 s  (our command)
+13:32:51.106   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:51.106   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:51.106   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 03 00 00 C8 11 64 00 A1 F1
+13:32:51.106   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:51.106    109.770 s  (our command)
+13:32:51.106   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:51.106   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:51.106   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:51.106   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:51.611    110.082 s  (our command)
+13:32:51.611   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:51.611   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:51.611   HTR (no reply)
+13:32:52.116    110.394 s  (our command)
+13:32:52.116   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:52.116   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:52.116   HTR (no reply)
+13:32:52.116    110.706 s  (our command)
+13:32:52.116   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:52.116   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:52.116   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 03 00 00 C8 11 64 00 A1 F1
+13:32:52.116   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:52.620    111.018 s  (our command)
+13:32:52.620   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:52.620   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:52.620   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:52.620   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:53.126    111.330 s  (our command)
+13:32:53.126   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:53.126   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:53.126   HTR (no reply)
+13:32:53.126    111.642 s  (our command)
+13:32:53.126   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:53.126   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:53.126   HTR (no reply)
+13:32:53.631    111.954 s  (our command)
+13:32:53.631   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:53.631   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:53.631   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:53.631   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:53.631    112.266 s  (our command)
+13:32:53.631   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:53.631   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:53.631   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:53.631   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:54.137    112.578 s  (our command)
+13:32:54.137   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:54.137   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:54.137   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:54.137   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:54.643    112.890 s  (our command)
+13:32:54.643   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:54.643   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:54.643   HTR (no reply)
+13:32:54.643    113.202 s  (our command)
+13:32:54.643   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:54.643   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:54.643   HTR (no reply)
+13:32:55.148    113.514 s  (our command)
+13:32:55.148   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:55.148   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:55.148   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:55.148   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:55.148    113.826 s  (our command)
+13:32:55.148   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:55.148   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:55.148   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:55.148   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:55.652    114.138 s  (our command)
+13:32:55.652   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:55.652   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:55.652   HTR (no reply)
+13:32:56.155    114.450 s  (our command)
+13:32:56.155   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:56.155   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:56.155   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:56.155   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:56.155    114.762 s  (our command)
+13:32:56.155   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:56.155   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:56.155   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:56.155   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:56.660    115.074 s  (our command)
+13:32:56.660   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:56.660   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:56.660   HTR (no reply)
+13:32:57.165    115.386 s  (our command)
+13:32:57.165   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:57.165   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:57.165   HTR (no reply)
+13:32:57.165    115.698 s  (our command)
+13:32:57.165   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:57.165   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:57.165   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:32:57.165   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:57.668    116.010 s  (our command)
+13:32:57.668   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:57.668   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:57.668   HTR (no reply)
+13:32:57.668    116.322 s  (our command)
+13:32:57.668   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:57.668   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:57.668   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:57.668   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:58.169    116.634 s  (our command)
+13:32:58.169   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:58.169   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:58.169   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:58.169   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:58.671    116.946 s  (our command)
+13:32:58.671   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:58.671   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:58.671   HTR (no reply)
+13:32:58.671    117.258 s  (our command)
+13:32:58.671   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:58.671   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:58.671   HTR (no reply)
+13:32:59.174    117.570 s  (our command)
+13:32:59.174   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:59.174   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:59.174   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:32:59.174   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:32:59.676    117.882 s  (our command)
+13:32:59.676   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:59.676   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:59.676   HTR (no reply)
+13:32:59.676    118.194 s  (our command)
+13:32:59.676   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:32:59.676   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:32:59.676   HTR (no reply)
+13:33:00.176    118.506 s  (our command)
+13:33:00.176   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:00.176   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:00.176   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:00.176   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:00.176    118.818 s  (our command)
+13:33:00.680   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:00.680   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:00.680   HTR (no reply)
+13:33:00.680    119.130 s  (our command)
+13:33:00.680   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:00.680   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:00.680   HTR (no reply)
+13:33:01.182    119.442 s  (our command)
+13:33:01.182   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:01.182   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:01.182   HTR (no reply)
+13:33:01.182    119.754 s  (our command)
+13:33:01.182   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:01.182   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:01.182   HTR (no reply)
+13:33:01.182 -- stats: bytes=172860 ctl=0 htr=0 ctl-without-reply=0 htr-without-ctl=0 crc-fails=0 skipped-bytes=0 ctl-period=0ms uart-errors: frame=0 parity=0 break=2633 overflow=0
+13:33:01.182 -- splunk: wifi=up ip=192.168.1.50 rssi=-65 clock=ntp hec_sent=60 hec_failed_posts=0 last_http=200 queued=0 dropped=0 rate=limited
+13:33:01.687    120.066 s  (our command)
+13:33:01.687   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:01.687   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:01.687   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:33:01.687   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:02.192    120.387 s  (our command)
+13:33:02.192   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:02.192   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:02.192   HTR (no reply)
+13:33:02.192    120.700 s  (our command)
+13:33:02.192   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:02.192   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:02.192   HTR 76 16 00 00 00 85 00 00 00 00 00 16 00 00 00 04 00 00 C8 11 64 00 61 87
+13:33:02.192   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=22C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:02.695    121.012 s  (our command)
+13:33:02.695   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:02.695   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:02.695   HTR (no reply)
+13:33:02.695    121.324 s  (our command)
+13:33:02.695   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:02.695   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:02.695   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 03 00 00 C8 11 64 00 E5 FE
+13:33:02.695   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:03.196    121.636 s  (our command)
+13:33:03.196   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:03.196   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:03.196   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:03.196   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:03.196    121.948 s  (our command)
+13:33:03.196   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:03.196   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:03.196   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:03.196   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:03.697    122.260 s  (our command)
+13:33:03.697   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:03.697   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:03.697   HTR (no reply)
+13:33:04.202    122.572 s  (our command)
+13:33:04.202   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:04.202   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:04.202   HTR (no reply)
+13:33:04.706    122.884 s  (our command)
+13:33:04.706   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:04.706   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:04.706   HTR (no reply)
+13:33:04.706    123.196 s  (our command)
+13:33:04.706   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:04.706   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:04.706   HTR (no reply)
+13:33:05.210    123.508 s  (our command)
+13:33:05.210   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:05.210   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:05.210   HTR (no reply)
+13:33:05.210    123.820 s  (our command)
+13:33:05.210   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:05.210   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:05.210   HTR (no reply)
+13:33:05.714    124.132 s  (our command)
+13:33:05.714   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:05.714   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:05.714   HTR (no reply)
+13:33:05.714    124.444 s  (our command)
+13:33:05.714   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:05.714   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:05.714   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:05.714   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:06.215    124.756 s  (our command)
+13:33:06.215   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:06.215   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:06.215   HTR (no reply)
+13:33:06.720    125.068 s  (our command)
+13:33:06.720   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:06.720   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:06.720   HTR (no reply)
+13:33:06.720    125.381 s  (our command)
+13:33:06.720   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:06.720   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:06.720   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:06.720   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:07.225    125.693 s  (our command)
+13:33:07.225   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:07.225   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:07.225   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:07.225   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:07.731    126.005 s  (our command)
+13:33:07.731   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:07.731   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:07.731   HTR (no reply)
+13:33:07.731    126.317 s  (our command)
+13:33:07.731   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:07.731   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:07.731   HTR (no reply)
+13:33:08.233    126.629 s  (our command)
+13:33:08.233   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:08.233   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:08.233   HTR (no reply)
+13:33:08.233    126.941 s  (our command)
+13:33:08.233   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:08.233   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:08.233   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:08.233   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:08.735    127.253 s  (our command)
+13:33:08.735   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:08.735   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:08.735   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:08.735   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:09.236    127.565 s  (our command)
+13:33:09.236   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:09.236   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:09.236   HTR (no reply)
+13:33:09.236    127.877 s  (our command)
+13:33:09.740   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:09.740   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:09.740   HTR (no reply)
+13:33:09.740    128.189 s  (our command)
+13:33:09.740   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:09.740   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:09.740   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:09.740   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:10.245    128.501 s  (our command)
+13:33:10.245   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:10.245   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:10.245   HTR (no reply)
+13:33:10.245    128.813 s  (our command)
+13:33:10.245   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:10.245   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:10.245   HTR (no reply)
+13:33:10.751    129.125 s  (our command)
+13:33:10.751   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:10.751   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:10.751   HTR (no reply)
+13:33:11.252    129.437 s  (our command)
+13:33:11.252   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:11.252   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:11.252   HTR (no reply)
+13:33:11.252    129.749 s  (our command)
+13:33:11.252   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:11.252   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:11.252   HTR (no reply)
+13:33:11.758    130.061 s  (our command)
+13:33:11.758   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:11.758   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:11.758   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:11.758   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:11.758    130.373 s  (our command)
+13:33:11.758   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:11.758   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:11.758   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:11.758   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:12.261    130.685 s  (our command)
+13:33:12.261   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:12.261   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:12.261   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:12.261   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:12.261    130.997 s  (our command)
+13:33:12.261   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:12.261   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:12.261   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:12.261   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:12.765    131.309 s  (our command)
+13:33:12.765   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:12.765   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:12.765   HTR (no reply)
+13:33:13.270    131.621 s  (our command)
+13:33:13.270   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:13.270   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:13.270   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:13.270   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:13.270    131.933 s  (our command)
+13:33:13.270   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:13.270   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:13.270   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:13.270   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:13.773    132.245 s  (our command)
+13:33:13.773   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:13.773   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:13.773   HTR (no reply)
+13:33:14.278    132.557 s  (our command)
+13:33:14.278   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:14.278   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:14.278   HTR (no reply)
+13:33:14.278    132.869 s  (our command)
+13:33:14.278   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:14.278   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:14.278   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:14.278   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:14.782    133.181 s  (our command)
+13:33:14.782   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:14.782   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:14.782   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:14.782   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:14.782    133.493 s  (our command)
+13:33:14.782   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:14.782   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:14.782   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:14.782   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:15.285    133.805 s  (our command)
+13:33:15.285   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:15.285   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:15.285   HTR (no reply)
+13:33:15.785    134.117 s  (our command)
+13:33:15.785   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:15.785   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:15.785   HTR (no reply)
+13:33:15.785    134.429 s  (our command)
+13:33:16.290   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:16.290   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:16.290   HTR (no reply)
+13:33:16.290    134.741 s  (our command)
+13:33:16.290   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:16.290   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:16.290   HTR (no reply)
+13:33:16.795    135.053 s  (our command)
+13:33:16.795   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:16.795   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:16.795   HTR (no reply)
+13:33:16.795    135.365 s  (our command)
+13:33:16.795   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:16.795   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:16.795   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:16.795   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:17.298    135.677 s  (our command)
+13:33:17.298   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:17.298   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:17.298   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:17.298   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:17.298    135.989 s  (our command)
+13:33:17.298   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:17.298   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:17.298   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:17.298   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:17.801    136.301 s  (our command)
+13:33:17.801   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:17.801   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:17.801   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:17.801   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:18.302    136.613 s  (our command)
+13:33:18.302   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:18.302   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:18.302   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:18.302   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:18.302    136.925 s  (our command)
+13:33:18.302   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:18.302   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:18.302   HTR (no reply)
+13:33:18.804    137.237 s  (our command)
+13:33:18.804   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:18.804   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:18.804   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:18.804   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:18.804    137.549 s  (our command)
+13:33:18.804   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:18.804   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:18.804   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:18.804   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:19.306    137.861 s  (our command)
+13:33:19.306   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:19.306   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:19.306   HTR (no reply)
+13:33:19.812    138.173 s  (our command)
+13:33:19.812   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:19.812   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:19.812   HTR (no reply)
+13:33:20.313    138.485 s  (our command)
+13:33:20.313   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:20.313   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:20.313   HTR (no reply)
+13:33:20.313    138.797 s  (our command)
+13:33:20.313   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:20.313   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:20.313   HTR (no reply)
+13:33:20.313    139.109 s  (our command)
+13:33:20.814   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:20.814   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:20.814   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:20.814   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:20.814    139.421 s  (our command)
+13:33:20.814   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:20.814   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:20.814   HTR (no reply)
+13:33:21.319    139.733 s  (our command)
+13:33:21.319   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:21.319   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:21.319   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:21.319   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:21.319    140.045 s  (our command)
+13:33:21.319   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:21.319   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:21.319   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:21.319   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:21.821    140.357 s  (our command)
+13:33:21.821   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:21.821   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:21.821   HTR (no reply)
+13:33:22.327    140.669 s  (our command)
+13:33:22.327   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:22.327   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:22.327   HTR (no reply)
+13:33:22.327    140.981 s  (our command)
+13:33:22.327   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:22.327   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:22.327   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:22.327   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:22.832    141.293 s  (our command)
+13:33:22.832   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:22.832   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:22.832   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:22.832   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:23.337    141.605 s  (our command)
+13:33:23.337   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:23.337   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:23.337   HTR (no reply)
+13:33:23.337    141.917 s  (our command)
+13:33:23.337   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:23.337   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:23.337   HTR (no reply)
+13:33:23.842    142.229 s  (our command)
+13:33:23.842   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:23.842   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:23.842   HTR (no reply)
+13:33:23.842    142.541 s  (our command)
+13:33:23.842   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:23.842   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:23.842   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:23.842   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:24.344    142.853 s  (our command)
+13:33:24.344   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:24.344   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:24.344   HTR (no reply)
+13:33:24.844    143.165 s  (our command)
+13:33:24.844   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:24.844   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:24.844   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:24.844   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:24.844    143.477 s  (our command)
+13:33:24.844   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:25.350   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:25.350   HTR (no reply)
+13:33:25.350    143.789 s  (our command)
+13:33:25.350   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:25.350   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:25.350   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:25.350   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:25.856    144.101 s  (our command)
+13:33:25.856   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:25.856   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:25.856   HTR (no reply)
+13:33:25.856    144.413 s  (our command)
+13:33:25.856   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:25.856   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:25.856   HTR (no reply)
+13:33:26.358    144.725 s  (our command)
+13:33:26.358   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:26.358   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:26.358   HTR (no reply)
+13:33:26.863    145.037 s  (our command)
+13:33:26.863   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:26.863   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:26.863   HTR (no reply)
+13:33:26.863    145.349 s  (our command)
+13:33:26.863   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:26.863   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:26.863   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:26.863   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:27.365    145.661 s  (our command)
+13:33:27.365   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:27.365   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:27.365   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:27.365   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:27.365    145.973 s  (our command)
+13:33:27.365   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:27.365   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:27.365   HTR (no reply)
+13:33:27.866    146.285 s  (our command)
+13:33:27.866   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:27.866   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:27.866   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:27.866   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:28.371    146.597 s  (our command)
+13:33:28.371   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:28.371   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:28.371   HTR (no reply)
+13:33:28.371    146.909 s  (our command)
+13:33:28.371   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:28.371   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:28.371   HTR (no reply)
+13:33:28.876    147.221 s  (our command)
+13:33:28.876   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:28.876   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:28.876   HTR (no reply)
+13:33:28.876    147.533 s  (our command)
+13:33:28.876   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:28.876   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:28.876   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:28.876   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:29.380    147.845 s  (our command)
+13:33:29.380   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:29.380   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:29.380   HTR (no reply)
+13:33:29.881    148.157 s  (our command)
+13:33:29.881   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:29.881   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:29.881   HTR (no reply)
+13:33:29.881    148.469 s  (our command)
+13:33:29.881   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:29.881   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:29.881   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:29.881   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:30.387    148.781 s  (our command)
+13:33:30.387   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:30.387   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:30.387   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:30.387   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:30.890    149.093 s  (our command)
+13:33:30.890   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:30.890   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:30.890   HTR (no reply)
+13:33:30.890    149.405 s  (our command)
+13:33:30.890   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:30.890   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:30.890   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:30.890   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:31.390    149.717 s  (our command)
+13:33:31.390   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:31.390   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:31.390   HTR (no reply)
+13:33:31.390    150.029 s  (our command)
+13:33:31.390   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:31.891   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:31.891   HTR (no reply)
+13:33:31.891    150.341 s  (our command)
+13:33:31.891   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:31.891   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:31.891   HTR (no reply)
+13:33:31.891    150.653 s  (our command)
+13:33:31.891   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:31.891   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:31.891   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:32.396   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:32.396    150.965 s  (our command)
+13:33:32.396   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:32.396   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:32.396   HTR (no reply)
+13:33:32.898    151.277 s  (our command)
+13:33:32.898   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:32.898   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:32.898   HTR (no reply)
+13:33:33.403    151.589 s  (our command)
+13:33:33.403   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:33.403   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:33.403   HTR (no reply)
+13:33:33.403    151.901 s  (our command)
+13:33:33.403   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:33.403   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:33.403   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:33.403   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:33.905    152.213 s  (our command)
+13:33:33.905   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:33.905   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:33.905   HTR (no reply)
+13:33:33.905    152.525 s  (our command)
+13:33:33.905   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:33.905   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:33.905   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:33.905   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:34.406    152.837 s  (our command)
+13:33:34.406   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:34.406   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:34.406   HTR (no reply)
+13:33:34.406    153.149 s  (our command)
+13:33:34.406   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:34.406   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:34.406   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:34.406   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:34.912    153.461 s  (our command)
+13:33:34.912   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:34.912   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:34.912   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:34.912   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:35.417    153.773 s  (our command)
+13:33:35.417   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:35.417   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:35.417   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:35.417   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:35.417    154.085 s  (our command)
+13:33:35.417   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:35.417   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:35.417   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:35.417   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:35.917    154.397 s  (our command)
+13:33:35.917   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:35.917   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:35.917   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:35.917   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:36.419    154.709 s  (our command)
+13:33:36.419   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:36.419   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:36.419   HTR (no reply)
+13:33:36.419    155.021 s  (our command)
+13:33:36.419   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:36.419   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:36.419   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:36.419   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:36.924    155.333 s  (our command)
+13:33:36.924   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:36.924   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:36.924   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:36.924   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:36.924    155.645 s  (our command)
+13:33:36.924   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:36.924   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:36.924   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:36.924   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:37.425    155.957 s  (our command)
+13:33:37.425   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:37.425   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:37.425   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:37.425   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:37.925    156.269 s  (our command)
+13:33:37.925   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:37.925   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:37.925   HTR (no reply)
+13:33:37.925    156.581 s  (our command)
+13:33:37.925   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:37.925   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:37.925   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:37.925   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:38.471    156.893 s  (our command)
+13:33:38.471   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:38.471   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:38.471   HTR (no reply)
+13:33:38.471    157.205 s  (our command)
+13:33:38.471   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:38.471   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:38.471   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:38.471   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:38.977    157.517 s  (our command)
+13:33:38.977   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:38.977   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:38.977   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:38.977   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:39.482    157.829 s  (our command)
+13:33:39.482   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:39.482   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:39.482   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:39.482   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:39.982    158.141 s  (our command)
+13:33:39.982   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:39.982   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:39.982   HTR (no reply)
+13:33:39.982    158.453 s  (our command)
+13:33:39.982   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:39.982   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:39.982   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:39.982   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:39.982    158.765 s  (our command)
+13:33:39.982   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:40.486   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:40.486   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:40.486   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:40.486    159.077 s  (our command)
+13:33:40.486   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:40.486   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:40.486   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:40.486   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:40.990    159.389 s  (our command)
+13:33:40.990   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:40.990   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:40.990   HTR (no reply)
+13:33:41.490    159.701 s  (our command)
+13:33:41.490   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:41.490   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:41.490   HTR (no reply)
+13:33:41.490    160.013 s  (our command)
+13:33:41.490   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:41.490   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:41.490   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:41.490   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:41.990    160.325 s  (our command)
+13:33:41.990   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:41.990   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:41.990   HTR (no reply)
+13:33:41.990    160.637 s  (our command)
+13:33:42.491   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:42.491   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:42.491   HTR (no reply)
+13:33:42.491    160.949 s  (our command)
+13:33:42.491   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:42.491   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:42.491   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 03 00 00 C8 11 64 00 E5 FE
+13:33:42.491   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.03A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:42.491    161.261 s  (our command)
+13:33:42.491   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:42.992   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:42.992   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:42.992   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:42.992    161.573 s  (our command)
+13:33:42.992   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:42.992   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:42.992   HTR (no reply)
+13:33:43.497    161.885 s  (our command)
+13:33:43.497   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:43.497   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:43.497   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:43.497   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:43.497    162.197 s  (our command)
+13:33:43.497   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:43.497   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:43.497   HTR 76 16 00 00 00 85 00 00 00 00 00 15 00 00 00 04 00 00 C8 11 64 00 25 88
+13:33:43.497   HTR state=0 Off | err=no error (b3=0) | supply=13.3V fan=0rpm 0.0V | hx=21C | glow=0.0V 0.04A | pump=0.0Hz fixedHz=1.7 b20=100
+13:33:44.002    162.509 s  (our command)
+13:33:44.002   OUR 76 16 00 00 08 0A 36 05 46 10 CC 78 01 CD 08 23 05 00 EB 47 00 C8 60 6C
+13:33:44.002   OUR LCD cmd=none room=0C set=8C mode=fixed Hz pump=1.0-5.4Hz fan=1350-4300rpm sys=12.0V SN-1 limits=8-35C PF-5 prime=no b18-19=EB47 alt=200m
+13:33:44.002   HTR (no reply)
