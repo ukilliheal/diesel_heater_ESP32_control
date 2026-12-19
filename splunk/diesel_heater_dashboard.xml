@@ -1,6 +1,6 @@
 <form version="1.1" theme="dark" refresh="0">
   <label>Diesel Heater Live</label>
-  <description>The heater's own reports, read off the blue wire by the ESP32 sniffer (index diesel_heater). Updates every few seconds. Fuel and heat figures are estimates (0.022 mL per pump stroke, ~10 kWh per litre of diesel).</description>
+  <description>Pick a heater above (each board logs under its own host name). The heater's own reports, read off the blue wire by the ESP32 sniffer (index diesel_heater). Updates every few seconds. Fuel and heat figures are estimates (0.022 mL per pump stroke, ~10 kWh per litre of diesel).</description>
 
   <init>
     <set token="deg">°F</set>
@@ -8,6 +8,17 @@
   </init>
 
   <fieldset submitButton="false" autoRun="true">
+    <input type="dropdown" token="heater" searchWhenChanged="true">
+      <label>Heater</label>
+      <search>
+        <query>index=diesel_heater sourcetype="diesel_heater:stats" | stats latest(heater_name) as name latest(_time) as seen by host | eval label=coalesce(name, host)." (".host.")" | sort - seen | fields host label</query>
+        <earliest>-7d@d</earliest>
+        <latest>now</latest>
+      </search>
+      <fieldForLabel>label</fieldForLabel>
+      <fieldForValue>host</fieldForValue>
+      <selectFirstChoice>true</selectFirstChoice>
+    </input>
     <input type="time" token="time">
       <label>Time range (charts)</label>
       <default>
@@ -36,7 +47,7 @@
   <!-- Latest exchange, for the single values. -->
   <search id="now">
     <query><![CDATA[
-index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+index=diesel_heater host="$heater$" sourcetype="diesel_heater:exchange" kind=exchange state=*
 | head 1
 | eval age=round(now()-_time,0)
 | eval hx=if("$unit$"=="us", round(hx_c*9/5+32), hx_c)
@@ -55,7 +66,7 @@ index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
   <!-- Everything over time, for the charts. -->
   <search id="ts">
     <query><![CDATA[
-index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+index=diesel_heater host="$heater$" sourcetype="diesel_heater:exchange" kind=exchange state=*
 | eval hx=if("$unit$"=="us", hx_c*9/5+32, hx_c)
 | timechart bins=400 avg(hx) as heat_exchanger avg(pump_hz) as pump_hz avg(fan_rpm) as fan_rpm
     avg(glow_a) as glow_plug_a avg(glow_v) as glow_plug_v avg(supply_v) as battery_v
@@ -252,7 +263,7 @@ index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
       <table>
         <search>
           <query><![CDATA[
-index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+index=diesel_heater host="$heater$" sourcetype="diesel_heater:exchange" kind=exchange state=*
 | sort 0 _time
 | delta _time as dt
 | eval dt=if(isnull(dt) OR dt>5, 1, dt)
@@ -279,7 +290,7 @@ index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
       <table>
         <search>
           <query><![CDATA[
-index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
+index=diesel_heater host="$heater$" sourcetype="diesel_heater:exchange" kind=exchange state=*
 | sort 0 _time
 | streamstats current=f last(state_name) as prev
 | where isnull(prev) OR state_name!=prev OR cmd=="start" OR cmd=="stop"
@@ -310,7 +321,7 @@ index=diesel_heater sourcetype="diesel_heater:exchange" kind=exchange state=*
       <table>
         <search>
           <query><![CDATA[
-index=diesel_heater sourcetype="diesel_heater:stats" kind=stats
+index=diesel_heater host="$heater$" sourcetype="diesel_heater:stats" kind=stats
 | head 1
 | eval Uptime=tostring(round(uptime_ms/1000),"duration"), "Wi-Fi signal"=rssi." dBm"
 | eval "Exchange period"=ctl_period_ms." ms", "Bad frames"=crc_fails, "Sent to Splunk"=hec_sent, "Lost (queue full)"=hec_dropped
