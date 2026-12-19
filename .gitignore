@@ -1,5 +1,7 @@
 # Secrets
 home_config.h
+update_key.h
+*.pem
 splunk/api.json
 *.secret
 .env

@@ -6,6 +6,7 @@
 #include <ESPmDNS.h>
 #include <WebServer.h>
 
+#include "auth.h"
 #include "changelog.h"
 
 namespace ota {
@@ -71,9 +72,14 @@ nav a{flex:1;max-width:140px;text-align:center;padding:10px 0 12px;color:var(--m
 nav a.on{color:var(--acc)}nav a i{display:block;font-style:normal;font-size:20px;line-height:1.2}
 .rnd{flex:none;width:52px;height:52px;padding:0;border-radius:50%;font-size:26px;line-height:1}
 .seg{display:flex;gap:0;border:1px solid var(--mut);border-radius:10px;overflow:hidden;max-width:300px;margin:0 auto}.seg button{font-size:15px;padding:8px;border-radius:0;background:none;color:var(--fg)}.seg button.on{background:var(--acc);color:#fff}
+.lockbar{border:1px solid var(--warn)}.lockbar.open{border-color:var(--line)}
+body.locked main button:not(.loc),body.locked main input:not(.loc),body.locked main select:not(.loc){pointer-events:none;opacity:.35}
 .view{display:none}.view.on{display:block}
 </style></head><body><main>
-<div class="row" style="align-items:center"><h1 style="flex:1" id="hname">Diesel heater</h1><button id="unit">°F</button></div>
+<div class="row" style="align-items:center"><h1 style="flex:1" id="hname">Diesel heater</h1><button id="unit" class="loc">°F</button></div>
+<div id="lockbar" class="card lockbar" style="display:none"><div id="lbtxt" style="font-weight:600"></div>
+ <div id="lbform" class="row" style="align-items:center;margin-top:8px"><input id="lbpw" class="loc" type="password" autocomplete="current-password" placeholder="Password" style="flex:1;min-width:0"><button id="lbgo" class="loc" style="flex:none;background:var(--acc);font-size:15px;padding:8px 14px">Unlock</button></div>
+ <button id="lbout" class="lb loc" style="display:none;margin-top:6px">Lock now</button><div class="sub" id="lbmsg"></div></div>
 
 <section class="view on" id="v-home">
 <div class="card">
@@ -116,7 +122,7 @@ nav a.on{color:var(--acc)}nav a i{display:block;font-style:normal;font-size:20px
 
 <section class="view" id="v-hist">
 <div class="card" id="histcard" style="position:relative"><div class="row" style="align-items:center"><div class="k" style="flex:1">History</div>
-<div class="rng" id="rng"><button data-s="3600">1 h</button><button data-s="21600" class="on">6 h</button><button data-s="86400">24 h</button></div></div>
+<div class="rng" id="rng"><button data-s="3600" class="loc">1 h</button><button data-s="21600" class="on loc">6 h</button><button data-s="86400" class="loc">24 h</button></div></div>
 <div class="sub" id="histnote" style="margin-top:4px">Shaded: heater on. Kept on the board since its last restart.</div><div id="charts"></div><div id="tip"></div></div>
 </section>
 
@@ -140,6 +146,18 @@ nav a.on{color:var(--acc)}nav a i{display:block;font-style:normal;font-size:20px
 <div class="f"><label for="stz">Time zone</label><select id="stz"></select></div>
 <div class="row"><button id="sset" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Save these settings</button></div>
 <div class="sub" id="setmsg" style="margin-top:8px"></div></div>
+<div class="card" id="authcard"><div class="k">Password for the controls</div>
+<div id="astat" style="font-weight:600;margin-top:6px"></div><div class="sub" id="asub"></div>
+<div id="aoff"><div class="f"><label for="anew">New password (6 or more characters)</label><input id="anew" type="password" maxlength="64" autocomplete="new-password" style="width:150px"></div>
+ <div class="f"><label for="anew2">Same again</label><input id="anew2" type="password" maxlength="64" autocomplete="new-password" style="width:150px"></div>
+ <div class="row"><button id="aon" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Turn on the password</button></div></div>
+<div id="aonf" style="display:none"><div class="f"><label for="acur">Current password</label><input id="acur" type="password" maxlength="64" autocomplete="current-password" style="width:150px"></div>
+ <div class="f"><label for="achg">New password (to change it)</label><input id="achg" type="password" maxlength="64" autocomplete="new-password" style="width:150px"></div>
+ <div class="row"><button id="achgo" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Change password</button><button id="aoffgo" class="ghost" style="flex:none;font-size:14px;padding:6px 12px">Turn off the password</button></div>
+ <div class="k" style="margin-top:12px">Devices that don't need the password</div><div id="alist" style="margin-top:4px"></div>
+ <div class="row" style="align-items:center;margin-top:6px"><input id="aip" maxlength="15" placeholder="IP address" autocapitalize="off" style="width:130px"><button id="aipgo" class="lb">Add</button><button id="ame" class="lb">Add this device</button></div></div>
+<div class="sub" id="amsg" style="margin-top:8px"></div>
+<div class="sub" style="margin-top:6px">With the password on, anything that changes the heater or the board needs it: turning on or off, the temperature, schedules and every setting. Anyone on the network can still see the readings. A login lasts until 15 minutes after the last control used. The heater's own display and remote always work. Forgot it? Hold the board's BOOT button for 5 seconds to turn the password off. Give an allowlisted device a fixed address in your router. The page is plain HTTP: if you put it on the internet, put HTTPS in front of it (and never allowlist that proxy).</div></div>
 <div class="card" id="logcard"><div class="k">Logging and time</div>
 <div id="lstat" style="font-weight:600;margin-top:6px"></div><div class="sub" id="lsub"></div>
 <div class="f"><label for="lhost">Log server (Splunk HTTP Event Collector)</label><input id="lhost" maxlength="63" autocapitalize="off" spellcheck="false" style="width:150px"></div>
@@ -155,8 +173,8 @@ nav a.on{color:var(--acc)}nav a i{display:block;font-style:normal;font-size:20px
 <div class="row" style="margin-top:8px"><button id="inst" style="background:var(--acc)">Install</button></div></div>
 <div class="f"><label for="autoupd">Install updates automatically (checked every 6 h; only while the heater is off)</label><input type="checkbox" id="autoupd" style="width:20px;height:20px"></div>
 <div class="sub" id="probnote"></div>
-<div class="row" style="margin-top:6px"><button class="lb" id="wnbtn">What's new</button></div>
-<div id="wncard" style="display:none;margin-top:8px"><div class="row" style="align-items:center"><div class="k" style="flex:1">What's new</div><button class="lb" id="wnclose">Close</button></div><div id="wnbody" style="margin-top:6px;font-size:14px"></div></div></div>
+<div class="row" style="margin-top:6px"><button class="lb loc" id="wnbtn">What's new</button></div>
+<div id="wncard" style="display:none;margin-top:8px"><div class="row" style="align-items:center"><div class="k" style="flex:1">What's new</div><button class="lb loc" id="wnclose">Close</button></div><div id="wnbody" style="margin-top:6px;font-size:14px"></div></div></div>
 <div class="card" id="wificard"><div class="k">This heater and Wi-Fi</div>
 <div class="f"><label for="iname">Name of this heater (page heading, browser tab)</label><input id="iname" maxlength="32" style="width:170px"></div>
 <div class="f"><label for="imdns">Web address</label><input id="imdns" maxlength="24" style="width:110px" autocapitalize="off" spellcheck="false"><span class="sub">.local</span><button class="lb" id="isave">Save</button></div>
@@ -176,7 +194,7 @@ nav a.on{color:var(--acc)}nav a i{display:block;font-style:normal;font-size:20px
 <div class="card"><div class="row" style="align-items:center"><div class="k" style="flex:1">Restart the board</div><button class="lb" id="rbt">Restart</button></div>
 <div class="sub" id="rbtmsg" style="margin-top:4px">Only while the heater is off: a restart pauses the link, and a running heater would fault. Settings and schedules are kept; history and the event log start again.</div></div>
 <div class="card"><div class="row" style="align-items:center"><div class="k" style="flex:1">Event log</div>
-<label class="sub" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="logd">Details</label><button class="lb" id="logp">Pause</button><button class="lb" id="logc">Clear</button></div>
+<label class="sub" style="display:flex;align-items:center;gap:4px"><input type="checkbox" id="logd" class="loc">Details</label><button class="lb loc" id="logp">Pause</button><button class="lb loc" id="logc">Clear</button></div>
 <div id="log" aria-live="off"></div><div class="sub" id="lognote" style="margin-top:4px">Events since the board last restarted (it keeps the last 120). Warnings are marked !.</div></div>
 </section>
 </main>
@@ -219,14 +237,14 @@ function render(){if(!d)return;const x=d.data||{};$('unit').textContent=F?'°F':
  $('pump').textContent=x.pump_hz!=null?x.pump_hz.toFixed(1)+' Hz':'–';$('fan').textContent=x.fan_rpm!=null?x.fan_rpm+' rpm':'–';
  $('glow').textContent=x.glow_a!=null?x.glow_a.toFixed(1)+' A':'–';$('level').textContent=lv!=null?lv:'–';
  $('link').textContent=(mitm?('Display: '+(d.display_age_ms>=0&&d.display_age_ms<3000?'connected':'not heard from')+' · mode: man in the middle'):('Mode: '+d.mode))+' · updates: '+(d.ota_ready?'ready':'paused while the heater runs');
- $('fw').textContent='Version '+d.fw+(d.probation?' (just installed, being checked)':'')+(d.available?'':' · '+d.update);
+ $('fw').textContent='Version '+d.fw+(d.probation?' (just installed, being checked)':'')+(d.signed?' · only signed updates':'')+(d.available?'':' · '+d.update);
  $('probnote').textContent=d.probation?'New firmware is kept once it has run 1 minute with Wi-Fi. If it crashes or gets no Wi-Fi, the board goes back to the previous version by itself.':'';
  $('updcard').style.display=d.available?'block':'none';
  if(d.available){$('updtxt').textContent='Update available: v'+d.available;$('inst').textContent='Install v'+d.available;
   $('inst').disabled=!d.ota_ready;$('updnote').textContent=d.ota_ready?'The board restarts to install it (about 30 s).':'Waiting: updates only install while the heater is off. '+d.update;}
  if(document.activeElement!==$('autoupd'))$('autoupd').checked=!!d.auto_update;
  $('rbt').disabled=!stale&&st!==0;
- renderSched();renderWifi();renderName();renderLog();
+ renderSched();renderWifi();renderName();renderLog();renderAuth();
  $('age').textContent='Updated '+(d.heater_age_ms>=0?(d.heater_age_ms/1000).toFixed(1)+' s ago':'never');}
 const DN=['S','M','T','W','T','F','S'],TZS=[['PST8PDT,M3.2.0,M11.1.0','US Pacific'],['MST7MDT,M3.2.0,M11.1.0','US Mountain'],['MST7','Arizona'],['CST6CDT,M3.2.0,M11.1.0','US Central'],['EST5EDT,M3.2.0,M11.1.0','US Eastern'],['AKST9AKDT,M3.2.0,M11.1.0','Alaska'],['HST10','Hawaii'],['UTC0','UTC']];
 let sdays=0x7F,sfilled=false,editIdx=null,listKey='';
@@ -371,7 +389,7 @@ function hover(ev,svg,x){if(!H||!H.rows.length)return;const rows=H.rows,rc=svg.g
  SER.forEach(s=>{if(s.opt&&r[s.k]==null)return;add(s.name+': '+fv(s,r[s.k]))});
  tip.style.display='block';const card=$('histcard').getBoundingClientRect(),tx=rc.left-card.left+X;
  tip.style.left=Math.min(Math.max(4,tx+12),card.width-tip.offsetWidth-4)+'px';tip.style.top=(rc.top-card.top-10)+'px'}
-document.querySelectorAll('#rng button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rng button').forEach(o=>o.className='');b.className='on';HR=+b.dataset.s;loadHist()});
+document.querySelectorAll('#rng button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rng button').forEach(o=>o.className='loc');b.className='on loc';HR=+b.dataset.s;loadHist()});
 addEventListener('resize',()=>drawHist());
 let logSeq=0,logPaused=false;const LOGMAX=500;
 async function pollLog(){if(logPaused)return;try{const t=await (await fetch('/api/log?since='+logSeq)).text();if(!t)return;const box=$('log'),atEnd=box.scrollHeight-box.scrollTop-box.clientHeight<20;
@@ -384,6 +402,31 @@ async function pollLog(){if(logPaused)return;try{const t=await (await fetch('/ap
 $('logp').onclick=()=>{logPaused=!logPaused;$('logp').textContent=logPaused?'Resume':'Pause';if(!logPaused)pollLog()};
 $('logc').onclick=()=>{$('log').innerHTML=''};
 $('logd').onchange=()=>{document.querySelectorAll('#log [data-k="d"]').forEach(r=>r.style.display=$('logd').checked?'':'none')};
+function aPost(body,okMsg,el='amsg'){return fetch('/api/auth',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body}).then(r=>r.json()).then(r=>{$(el).textContent=r.ok?okMsg:r.msg;poll();return r.ok}).catch(()=>{$(el).textContent='Board not reachable';return false})}
+function renderAuth(){const a=d.auth;if(!a)return;document.body.classList.toggle('locked',a.on&&!a.ok);
+ const lb=$('lockbar');lb.style.display=a.on?'':'none';lb.classList.toggle('open',a.ok);
+ $('lbtxt').textContent=!a.on?'':!a.ok?'🔒 Controls are locked':a.why==='allowlist'?'🔓 Unlocked on this device (allowlist)':'🔓 Unlocked · timeout in '+(a.left>60?Math.ceil(a.left/60)+' minutes':'under a minute');
+ $('lbform').style.display=a.on&&!a.ok?'flex':'none';$('lbout').style.display=a.why==='session'?'':'none';
+ if(a.wait&&!a.ok)$('lbmsg').textContent='Too many wrong passwords: try again in '+a.wait+' s.';
+ $('astat').textContent=a.on?'On':'Off: anyone on the network can use the controls';
+ $('asub').textContent=a.on?'This device ('+a.ip+'): '+(a.ok?(a.why==='allowlist'?'on the allowlist':'logged in'):'locked'):'';
+ $('aoff').style.display=a.on?'none':'';$('aonf').style.display=a.on?'':'none';
+ const key=a.allow.join(',')+a.ok;if($('alist').dataset.k!==key){$('alist').dataset.k=key;const box=$('alist');box.innerHTML='';
+  if(!a.allow.length){box.innerHTML='<div class="sub">None.</div>'}
+  a.allow.forEach(ip=>{const r=document.createElement('div');r.className='row';r.style.cssText='align-items:center;padding:4px 0';const t=document.createElement('div');t.style.flex='1';t.textContent=ip+(ip===a.ip?' (this device)':'');
+   const b=document.createElement('button');b.className='lb';b.textContent='Remove';b.onclick=()=>aPost('a=unallow&ip='+encodeURIComponent(ip),'Removed.');r.append(t,b);box.appendChild(r)})}}
+async function login(){const pw=$('lbpw').value;if(!pw)return;try{const r=await (await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'pw='+encodeURIComponent(pw)})).json();
+ $('lbmsg').textContent=r.ok?'':r.msg;if(r.ok)$('lbpw').value='';poll()}catch(e){$('lbmsg').textContent='Board not reachable'}}
+$('lbgo').onclick=login;$('lbpw').onkeydown=e=>{if(e.key==='Enter')login()};
+$('lbout').onclick=async()=>{await fetch('/api/logout',{method:'POST'});$('lbmsg').textContent='Locked.';poll()};
+$('aon').onclick=()=>{const p=$('anew').value;if(p.length<6){$('amsg').textContent='Use 6 or more characters.';return}if(p!==$('anew2').value){$('amsg').textContent='The two passwords differ.';return}
+ aPost('a=on&pw='+encodeURIComponent(p),'Password on. This device stays logged in for now.').then(ok=>{if(ok){$('anew').value=$('anew2').value=''}})};
+$('achgo').onclick=()=>{const p=$('achg').value;if(p.length<6){$('amsg').textContent='Use 6 or more characters.';return}
+ aPost('a=change&cur='+encodeURIComponent($('acur').value)+'&pw='+encodeURIComponent(p),'Password changed. Other devices need the new one.').then(ok=>{if(ok){$('acur').value=$('achg').value=''}})};
+$('aoffgo').onclick=()=>{if(!confirm('Turn the password off? Anyone on the network can then use the controls.'))return;
+ aPost('a=off&cur='+encodeURIComponent($('acur').value),'Password off.').then(ok=>{if(ok)$('acur').value=''})};
+$('aipgo').onclick=()=>aPost('a=allow&ip='+encodeURIComponent($('aip').value.trim()),'Added.').then(ok=>{if(ok)$('aip').value=''});
+$('ame').onclick=()=>aPost('a=allow&ip=me','Added this device.');
 let logFilled=false;
 function renderLog(){const l=d.log;if(!l)return;
  if(!logFilled){$('lhost').value=l.host;$('lport').value=l.port;$('lntp').value=l.ntp;logFilled=true}
@@ -469,6 +512,7 @@ void handleStatus() {
   if (kTxEnabled) j += "," + sched::statusFields();
   j += "," + net::statusFields();
   j += "," + hec::statusFields();
+  j += "," + auth::statusFields(server);
   j += ",\"data\":{" + hec::exchangeFields(haveDisplay ? displayFrame : nullptr, haveHtr ? lastHtr : nullptr, 0) + "}}";
   server.send(200, "application/json", j);
 }
@@ -526,14 +570,51 @@ void handleScheduleSettings() {
   sendResult(sched::putSettings(numArg("cap"), server.arg("tz"), server.hasArg("lvc") ? numArg("lvc") : lvcDeci));
 }
 
+// A post from a page on another site (a browser sends its Origin): refused, so a web page
+// elsewhere can't use this board's controls through a visitor's browser.
+bool sameOrigin() {
+  String o = server.header("Origin");
+  if (!o.length()) return true;  // not from a browser page (curl, scripts)
+  int at = o.indexOf("://");
+  return at >= 0 && o.substring(at + 3) == server.hostHeader();
+}
+
+void sendJson(int code, const String& j) { server.send(code, "application/json", j); }
+
+// A control: refused unless the controls are unlocked for this client (auth.h).
+void ctl(const char* uri, std::function<void()> fn) {
+  server.on(uri, HTTP_POST, [fn] {
+    if (!sameOrigin()) return sendJson(403, "{\"ok\":false,\"msg\":\"refused: from another site\"}");
+    if (!auth::why(server, true)[0])
+      return sendJson(401, "{\"ok\":false,\"locked\":true,\"msg\":\"Controls are locked: log in first.\"}");
+    fn();
+  });
+}
+
+void setSessionCookie(const String& tok) {
+  server.sendHeader("Set-Cookie", "hs=" + tok + "; Path=/; HttpOnly; SameSite=Strict");
+}
+
 void begin() {
-  if (!hec::enabled) return;  // no Wi-Fi configured
-  server.on("/", HTTP_GET, [] { server.send_P(200, "text/html", kPage); });
+  if (!hec::enabled) return;
+  auth::load();
+  static const char* kHeaders[] = {"Cookie", "Origin"};
+  server.collectHeaders(kHeaders, 2);  // no Wi-Fi configured
+  server.on("/", HTTP_GET, [] {
+    server.sendHeader("X-Frame-Options", "DENY");  // no framing (clickjacking)
+    server.sendHeader("X-Content-Type-Options", "nosniff");
+    server.sendHeader("Referrer-Policy", "no-referrer");
+    server.sendHeader("Content-Security-Policy",
+                      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; "
+                      "img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'");
+    server.sendHeader("Cache-Control", "no-store");
+    server.send_P(200, "text/html", kPage);
+  });
   server.on("/api/status", HTTP_GET, handleStatus);
-  server.on("/api/start", HTTP_POST, [] { handleCommand(Cmd::Start); });
-  server.on("/api/stop", HTTP_POST, [] { handleCommand(Cmd::Stop); });
-  server.on("/api/level", HTTP_POST, handleLevel);
-  server.on("/api/identity", HTTP_POST, [] {
+  ctl("/api/start", [] { handleCommand(Cmd::Start); });
+  ctl("/api/stop", [] { handleCommand(Cmd::Stop); });
+  ctl("/api/level", handleLevel);
+  ctl("/api/identity", [] {
     String old = cfg::mdns;
     String err = cfg::setIdentity(server.arg("name"), server.arg("mdns"));
     if (!err.length()) {
@@ -546,7 +627,7 @@ void begin() {
     }
     sendResult(err);
   });
-  server.on("/api/logging", HTTP_POST, [] {  // log server (Splunk HEC) and time server
+  ctl("/api/logging", [] {  // log server (Splunk HEC) and time server
     String err = hec::setServers(server.arg("host"), server.arg("port").toInt(), server.arg("token"),
                                  server.arg("clear") == "1", server.arg("ntp"));
     if (!err.length()) {
@@ -562,35 +643,35 @@ void begin() {
     long s = server.hasArg("s") ? server.arg("s").toInt() : 21600;
     hist::serve(server, s < 60 ? 60 : s > 86400 ? 86400 : s);
   });
-  server.on("/api/schedule", HTTP_POST, handleSchedule);
-  server.on("/api/schedule/delete", HTTP_POST, handleScheduleDelete);
-  server.on("/api/hold", HTTP_POST, handleHold);
-  server.on("/api/run", HTTP_POST, [] {  // on demand: run for dur minutes
+  ctl("/api/schedule", handleSchedule);
+  ctl("/api/schedule/delete", handleScheduleDelete);
+  ctl("/api/hold", handleHold);
+  ctl("/api/run", [] {  // on demand: run for dur minutes
     if (!kTxEnabled) return sendResult(kListenOnly);
     sendResult(sched::runNow(numArg("dur")));
   });
-  server.on("/api/target", HTTP_POST, [] {  // thermostat target and range (+ and - on the page)
+  ctl("/api/target", [] {  // thermostat target and range (+ and - on the page)
     if (!kTxEnabled) return sendResult(kListenOnly);
     sendResult(sched::setTarget(numArg("tgt"), numArg("band")));
   });
-  server.on("/api/wifi/scan", HTTP_POST, [] {
+  ctl("/api/wifi/scan", [] {
     net::startScan();
     server.send(200, "application/json", "{\"ok\":true}");
   });
   server.on("/api/wifi/scan", HTTP_GET, [] { server.send(200, "application/json", net::scanJson()); });
-  server.on("/api/wifi", HTTP_POST, [] { sendResult(net::tryNetwork(server.arg("ssid"), server.arg("pass"))); });
-  server.on("/api/wifi/ap", HTTP_POST, [] { sendResult(net::setApPass(server.arg("pass"))); });
-  server.on("/api/wifi/retry", HTTP_POST, [] {
+  ctl("/api/wifi", [] { sendResult(net::tryNetwork(server.arg("ssid"), server.arg("pass"))); });
+  ctl("/api/wifi/ap", [] { sendResult(net::setApPass(server.arg("pass"))); });
+  ctl("/api/wifi/retry", [] {
     net::retryNow();
     sendResult("");
   });
-  server.on("/api/hold/end", HTTP_POST, handleHoldEnd);
-  server.on("/api/schedule/settings", HTTP_POST, handleScheduleSettings);
-  server.on("/api/update/auto", HTTP_POST, [] {
+  ctl("/api/hold/end", handleHoldEnd);
+  ctl("/api/schedule/settings", handleScheduleSettings);
+  ctl("/api/update/auto", [] {
     upd::setAuto(server.arg("on") == "1");
     server.send(200, "application/json", "{\"ok\":true}");
   });
-  server.on("/api/update", HTTP_POST, [] {
+  ctl("/api/update", [] {
     // install=1 (the Install button): installs and reboots if there's a newer release and the
     // heater is off. Otherwise (Check for update) it only looks.
     if (!ota::heaterSafe())  // a slow Gitea would pause the link to a running heater for seconds
@@ -599,7 +680,7 @@ void begin() {
       upd::check(server.arg("install") == "1");
     server.send(200, "application/json", "{\"ok\":true,\"msg\":\"" + jsonEscape(upd::lastResult) + "\"}");
   });
-  server.on("/api/reboot", HTTP_POST, [] {
+  ctl("/api/reboot", [] {
     // Only while the heater is off: a restart pauses the link, and a running heater faults E-08.
     if (!ota::heaterSafe()) return sendResult("Restart only while the heater is off: a running heater would fault.");
     if (want != Cmd::None) return sendResult("A command is in progress: try again in a few seconds.");
@@ -607,6 +688,38 @@ void begin() {
     hec::push(hec::envelope("diesel_heater:command", "\"kind\":\"board\",\"event\":\"restart\",\"source\":\"web\""));
     rebootAt = millis() + 1500;  // let this reply and the Splunk event go out first
     sendResult("");
+  });
+  server.on("/api/login", HTTP_POST, [] {
+    if (!sameOrigin()) return sendJson(403, "{\"ok\":false,\"msg\":\"refused: from another site\"}");
+    String tok, err = auth::login(server.arg("pw"), server.client().remoteIP(), tok);
+    if (!err.length()) setSessionCookie(tok);
+    sendResult(err);
+  });
+  server.on("/api/logout", HTTP_POST, [] {
+    if (!sameOrigin()) return sendJson(403, "{\"ok\":false,\"msg\":\"refused: from another site\"}");
+    auth::logout(server);
+    server.sendHeader("Set-Cookie", "hs=; Path=/; HttpOnly; SameSite=Strict; Max-Age=0");
+    sendResult("");
+  });
+  ctl("/api/auth", [] {  // the lock's settings: on, change, off, allowlist
+    String a = server.arg("a"), err;
+    IPAddress from = server.client().remoteIP();
+    if (a == "on") {
+      err = auth::enable(server.arg("pw"), from);
+      if (!err.length()) setSessionCookie(auth::newSession());  // don't lock out who turned it on
+    } else if (a == "change") {
+      err = auth::change(server.arg("cur"), server.arg("pw"), from);
+      if (!err.length()) setSessionCookie(auth::newSession());
+    } else if (a == "off") {
+      err = auth::disable(server.arg("cur"), from);
+    } else if (a == "allow") {
+      err = auth::allowAdd(server.arg("ip") == "me" ? from.toString() : server.arg("ip"));
+    } else if (a == "unallow") {
+      err = auth::allowRemove(server.arg("ip"));
+    } else {
+      err = "unknown action";
+    }
+    sendResult(err);
   });
   server.onNotFound([] {
     // On the fallback network, any other address (a phone's "are we online?" check) goes to the

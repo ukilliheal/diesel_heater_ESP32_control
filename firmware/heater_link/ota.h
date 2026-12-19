@@ -35,6 +35,13 @@ void begin() {
     Serial.println("-- OTA off: no OTA password in flash");
     return;
   }
+  if (!signing::ready) {
+    Serial.println("-- OTA off: the update signature check didn't install");
+    return;
+  }
+#if SIGNED_UPDATES
+  ArduinoOTA.setSignature(signing::verifier);  // pushes must be signed too (build.sh --ota signs them)
+#endif
   ArduinoOTA.setHostname(cfg::mdns.c_str());
   ArduinoOTA.setPort(kPort);
   ArduinoOTA.setPassword(cfg::otaPass.c_str());

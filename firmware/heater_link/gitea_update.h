@@ -162,6 +162,8 @@ bool check(bool install) {
   bool ok = false;
   if (code != 200 || len <= 0) {
     lastResult = tag + ": download HTTP " + code + " (is " + assetName() + " attached?)";
+  } else if (!signing::ready) {
+    lastResult = tag + ": the update signature check isn't installed: not installing";
   } else if (!Update.begin(len)) {
     lastResult = tag + String(": no room for ") + len + " bytes (" + Update.errorString() + ")";
   } else {
@@ -171,6 +173,9 @@ bool check(bool install) {
       lastResult = tag + " installed, rebooting";
     } else {
       lastResult = tag + String(": wrote ") + got + " of " + len + " bytes (" + Update.errorString() + ")";
+#if SIGNED_UPDATES
+      if (Update.getError() == UPDATE_ERROR_SIGN) lastResult = tag + ": not signed with this board's key: not installed";
+#endif
       Update.abort();
     }
   }
@@ -249,11 +254,12 @@ void setAuto(bool on) {
 }
 
 String statusFields() {
-  char b[360];
+  char b[420];
   snprintf(b, sizeof b,
-           "\"fw\":%d,\"latest_release\":%d,\"available\":%d,\"auto_update\":%s,\"update\":\"%s\",\"probation\":%s",
+           "\"fw\":%d,\"latest_release\":%d,\"available\":%d,\"auto_update\":%s,\"update\":\"%s\",\"probation\":%s,"
+           "\"signed\":%s",
            FW_VERSION, latestSeen, available, autoInstall ? "true" : "false", lastResult.c_str(),
-           pendingVerify ? "true" : "false");
+           pendingVerify ? "true" : "false", signing::kOn ? "true" : "false");
   return String(b);
 }
 

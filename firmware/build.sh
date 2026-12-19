@@ -58,5 +58,11 @@ if [ -n "$ota" ]; then
   [ -n "$pass" ] || { echo "no OTA_PASSWORD in heater_link/home_config.h"; exit 1; }
   espota="$HOME/Library/Arduino15/packages/esp32/hardware/esp32/4.0.0/tools/espota.py"
   echo "OTA upload to $ota (refused while the heater is running)..."
-  python3 "$espota" -r -i "$ota" -p 3232 --auth="$pass" -f "$sketch/$out/$sketch.ino.bin"
+  img="$sketch/$out/$sketch.ino.bin"
+  if [ -f heater_link/update_key.h ]; then  # signed updates (signing.h): the board refuses unsigned pushes
+    cp "$img" "$sketch/$out/$sketch.signed.bin"
+    img="$sketch/$out/$sketch.signed.bin"
+    python3 ../tools/update_key.py sign "$img" || exit 1
+  fi
+  python3 "$espota" -r -i "$ota" -p 3232 --auth="$pass" -f "$img"
 fi

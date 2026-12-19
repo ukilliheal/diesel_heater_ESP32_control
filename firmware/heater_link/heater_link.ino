@@ -506,8 +506,21 @@ bool requestLevel(int level, const char* source) {
 #include "history.h"
 #include "wifi_ap.h"
 #include "web.h"
+#include "signing.h"
 #include "ota.h"
 #include "gitea_update.h"
+
+// The forgotten-password way out: the board's BOOT button (GPIO0) held 5 s turns the controls
+// password off. GPIO0 only matters at power-up (held then, it starts the ROM bootloader).
+void bootButtonLoop(uint32_t now) {
+  static uint32_t downSince = 0;
+  if (digitalRead(0) != LOW) {
+    downSince = 0;
+    return;
+  }
+  if (!downSince) downSince = now ? now : 1;
+  else if (now - downSince >= 5000 && auth::on) auth::reset("BOOT button held 5 s");
+}
 
 // Low-battery cutout while running (heating up or running, not the glow-plug phase, which sags).
 void lvcLoop(uint32_t now) {
@@ -603,11 +616,12 @@ void sendStatsEvent() {
 void setup() {
   Serial.begin(115200);
   if (!kRgbLed) pinMode(kLedPin, OUTPUT);  // state LED, see updateStateLed()
+  pinMode(0, INPUT_PULLUP);                // BOOT button: held 5 s turns the controls password off
   delay(300);
   Serial.printf("\nheater_link: mode %s, %lu baud 8N1, heater side GPIO%d%s\n", kModeName, kBaud, kRxPin,
                 kMitm ? (kChip[0] ? ", display side GPIO5 (man in the middle)" : ", display side GPIO4 (man in the middle)") : kTxEnabled ? " (tap, transmit enabled)" : " (listen only)");
   Serial.println("Keys: h=hex d=decode s=stats p=pulse test r=raw edges w=wifi t=test event f=full rate"
-                 " S=start X=stop + -=level (mitm) U=check Gitea for an update");
+                 " S=start X=stop + -=level (mitm) U=check Gitea for an update P=controls password off");
   Serial.printf("firmware v%d (%s build, %s)\n", FW_VERSION, RELEASE_BUILD ? "release" : "dev",
                 kChip[0] ? "ESP32-S3" : "ESP32");
   cfg::load();
@@ -617,6 +631,7 @@ void setup() {
   ESP.restart();
 #endif
   elog::add('i', "board started: firmware v%d, mode %s", FW_VERSION, kModeName);
+  signing::begin();  // before anything can start an update
   upd::beginProbation();
   startUart();
   if (kMitm) mitm::begin();
@@ -664,6 +679,7 @@ void loop() {
   ota::loop();
   upd::loop();
   if (havePendingCtl && now - pendingCtlMs > 200) flushPendingCtl();
+  bootButtonLoop(now);
 
   // Nothing valid for a while: look at the raw signal, then go back to listening.
   // (Not in mitm mode: that would stop talking to the heater for 2 s.)
@@ -705,6 +721,10 @@ void loop() {
         Serial.printf("-- update check: %s\n", upd::lastResult.c_str());
         break;
       case 'S': requestCommand(Cmd::Start, "serial"); break;
+      case 'P':
+        auth::reset("USB serial key P");
+        Serial.println("-- controls password off");
+        break;
       case 'X': requestCommand(Cmd::Stop, "serial"); break;
       case 'f':
         hec::fullRate = !hec::fullRate;

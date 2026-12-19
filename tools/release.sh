@@ -48,6 +48,14 @@ for mode in listen tap mitm; do
   cp "firmware/heater_link/build-mode$n-s3-release/heater_link.ino.bin" "$out/heater_link_${mode}_s3.bin"
 done
 python3 -I tools/check_no_secrets.py "$out"/heater_link_*.bin
+# Signed updates (optional, signing.h): built with update_key.h, so boards accept only signed images.
+if [ -f firmware/heater_link/update_key.h ]; then
+  python3 tools/update_key.py status >/dev/null || { python3 tools/update_key.py status; exit 1; }
+  python3 tools/update_key.py sign "$out"/heater_link_*.bin
+  python3 tools/update_key.py verify "$out"/heater_link_*.bin >/dev/null
+else
+  echo "update signing not set up (no update_key.h): images unsigned"
+fi
 ls -l "$out"
 [ -z "${DRY_RUN:-}" ] || { echo "dry run: nothing published"; exit 0; }
 

@@ -4,6 +4,11 @@
 
 const char kChangelog[] PROGMEM = R"CL(## v11 (2026-12-18)
 - Logging and time server can be set on the page (More, "Logging and time"): the Splunk HTTP Event Collector's address, port and token, and the time server. Before, only a build with home_config.h could set them, so a board on a published release had no way to turn logging on. The token is never shown back; "Turn logging off" removes it.
+- Optional password for the controls (More, "Password for the controls"), off to start with. With it on, anything that changes the heater or the board needs a login on the page; readings stay visible to everyone. A login lasts until 15 minutes after the last control used. Devices on an allowlist (by IP address, e.g. a wall tablet) don't need it. The heater's own display and remote always work.
+- Forgot the password? Hold the board's BOOT button for 5 seconds (or key P on USB serial) to turn it off.
+- Wrong passwords: after 5 in a row, logins wait 30 seconds, doubling up to 15 minutes.
+- The board refuses control requests sent from other websites through your browser, and the page tells browsers not to show it inside other sites.
+- Optional signed updates: make a key with tools/update_key.py and build with it, and the board installs only updates signed with your key (releases and pushes from your computer alike). Off unless you set it up.
 ## v10 (2026-12-18)
 - Updates: the board missed the newest release once Gitea's list got long (v8 said "latest heater-v7" when v8 was out). It now reads the list a piece at a time, so the number of releases doesn't matter.
 - Updates: the board only checks Gitea while the heater is off, so a slow Gitea can't pause the link to a running heater.

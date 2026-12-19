@@ -368,6 +368,52 @@ Laid out like a home thermostat. Tabs at the bottom: Home, Schedule, History, Mo
   (just run), `POST /api/target?tgt=&band=` (0.1 °C), `POST /api/hold/end` (turn off a
   session), `POST /api/reboot` (only while off).
 
+## Password for the controls (firmware v11)
+
+Off to start with; More, "Password for the controls" turns it on (6 to 64 characters).
+- **Locked:** every request that changes something (`ctl()` in `web.h`: start, stop, target,
+  schedules, settings, Wi-Fi, logging, updates, restart, the lock's own settings) answers 401
+  without a login. Reading (`/`, `/api/status`, history, log, changelog) is open. The display,
+  its key fob, schedules already set and the USB serial keys are not affected.
+- **Login:** `POST /api/login` (`pw`) sets a session cookie `hs` (128-bit random token, HttpOnly,
+  SameSite=Strict). Up to 4 sessions, in RAM (a restart logs everyone out). A session ends 15 min
+  after the last control used; `POST /api/logout` or "Lock now" ends it at once.
+- **Allowlist:** up to 4 IP addresses that never need the password (`POST /api/auth`, `a=allow`,
+  `ip=` or `ip=me`; `a=unallow`). Give those devices a reserved address in the router.
+- **Storage:** NVS `auth`: `on`, a random 16-byte salt and the PBKDF2-HMAC-SHA256 hash (2000
+  rounds), never the password. Changing it (`a=change`, needs `cur`) logs out every session.
+  Turning it off (`a=off`) needs the current password.
+- **Wrong passwords:** after 5 in a row, every login waits 30 s, doubling up to 15 min (one
+  counter for everyone; allowlisted devices still work during a wait). Each is logged.
+- **Forgotten:** hold BOOT (GPIO0) 5 s, or key `P` on USB serial: the lock goes off (logged).
+- **Other sites:** a POST whose `Origin` isn't this board is refused (403), so another web page
+  can't use the controls through a visitor's browser. The page is sent with
+  `X-Frame-Options: DENY`, a Content-Security-Policy, `nosniff` and `no-referrer`.
+- **Limits:** plain HTTP, so the password and cookie cross the network readably. For internet
+  access put HTTPS in front (a reverse proxy such as Caddy) or use a VPN, and never allowlist the
+  proxy: every request would come from its address.
+
+## Signed updates (optional, firmware v11)
+
+Off unless set up. With it, a board installs only images signed with your private key, so a
+tampered download, a fake update server or a compromised release page can't put other firmware
+on it. Recommended for any board reachable from the internet.
+1. `python3 tools/update_key.py new` (from the repo root): makes an ECDSA P-256 key pair. The
+   private key goes to `~/.config/diesel-heater/update_signing_key.pem` (or `$UPDATE_SIGNING_KEY`);
+   **back it up**. The public key goes to `firmware/heater_link/update_key.h` (gitignored).
+2. Flash each board once over USB with a build that has `update_key.h`. From then on it refuses
+   unsigned images, and the Firmware line on its page says "only signed updates".
+3. `tools/release.sh` and `build.sh --ota` sign for you while `update_key.h` exists, and refuse if
+   the private key is missing or doesn't match. `update_key.py status` and `verify FILE` check.
+
+How: `signing.h` installs the ESP32 core's `UpdaterECDSAVerifier` before any update can start
+(`build_opt.h` builds the Update library with `UPDATE_SIGN`), for Gitea installs and ArduinoOTA
+pushes alike. The image is the core's format (`tools/bin_signing.py`): SHA-256, the DER signature
+zero-padded to 512 bytes, appended. If the check can't be installed, every update is refused.
+- Lose the private key: boards can only be updated over USB, with a new key.
+- Leak it: someone could sign firmware for your boards. Make a new one and reflash over USB.
+- Not secure boot: anyone with the board and a USB cable can still flash it.
+
 ## Holding a temperature (firmware v5, tap and mitm builds)
 
 Keeps the room in a range by stopping and restarting the heater: the home screen's thermostat
